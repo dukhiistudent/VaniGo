@@ -12,8 +12,8 @@
     "format:fix": "prettier --write .",
     "db:studio": "drizzle-kit studio",
     "db:push": "drizzle-kit push",
-    "db:seed:vanigo": "tsx ./scripts/prod.ts",
-    "db:prod": "tsx ./scripts/prod.ts"
+    "db:prod": "tsx ./scripts/prod.ts",
+    "db:seed:vanigo": "tsx ./scripts/prod.ts"
   },
   "dependencies": {
     "@clerk/nextjs": "^7.9.25",
@@ -41,9 +41,7 @@
     "stripe": "^23.1.0",
     "tailwind-merge": "^3.7.0",
     "tailwindcss-animate": "^1.0.7",
-    "tailwindcss": "^3.4.19",
-    "tsx": "^4.23.15",
-    "typescript": "^6"
+    "zustand": "^5.1.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
@@ -63,6 +61,11 @@
     "typescript": "^6"
   },
   "packageManager": "pnpm@11.11.0",
+  "author": {
+    "name": "Sanidhya Kumar Verma",
+    "email": "sanidhyyy@gmail.com",
+    "url": "https://github.com/sanidhyy"
+  },
   "description": "A story-led Sanskrit learning platform for English speakers, inspired by the Ramayana.",
   "keywords": [
     "vanigo",
@@ -85,5 +88,15 @@
   "homepage": "https://github.com/dukhiistudent/VaniGo",
   "bugs": {
     "url": "https://github.com/dukhiistudent/VaniGo/issues"
-  }
+  },
+  "funding": [
+    {
+      "type": "patreon",
+      "url": "https://www.patreon.com/sanidhy"
+    },
+    {
+      "type": "Buy me a coffee",
+      "url": "https://www.buymeacoffee.com/sanidhy"
+    }
+  ]
 }
