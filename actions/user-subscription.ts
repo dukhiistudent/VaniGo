@@ -3,7 +3,7 @@
 import { auth, currentUser } from "@clerk/nextjs/server";
 
 import { getUserSubscription } from "@/db/queries";
-import { stripe } from "@/lib/stripe";
+import { getStripe } from "@/lib/stripe";
 import { absoluteUrl } from "@/lib/utils";
 
 const returnUrl = absoluteUrl("/shop");
@@ -15,8 +15,9 @@ export const createStripeUrl = async () => {
   if (!userId || !user) throw new Error("Unauthorized.");
 
   const userSubscription = await getUserSubscription();
+  const stripe = getStripe();
 
-  // redirect user to customer portal who already have a subscription
+  // Redirect existing subscribers to the customer portal.
   if (userSubscription && userSubscription.stripeCustomerId) {
     const stripeSession = await stripe.billingPortal.sessions.create({
       customer: userSubscription.stripeCustomerId,
@@ -26,7 +27,7 @@ export const createStripeUrl = async () => {
     return { data: stripeSession.url };
   }
 
-  // checkout
+  // Create a checkout session for a new subscriber.
   const stripeSession = await stripe.checkout.sessions.create({
     mode: "subscription",
     allowed_payment_method_types: ["card"],
@@ -40,7 +41,7 @@ export const createStripeUrl = async () => {
             name: "Lingo Pro",
             description: "Unlimited hearts.",
           },
-          unit_amount: 2000, // $20.00 USD
+          unit_amount: 2000,
           recurring: {
             interval: "month",
           },
