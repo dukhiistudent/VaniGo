@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="indigo">#2B2670</color>
+    <color name="marigold">#FFC94D</color>
+    <color name="vermilion">#D93A2B</color>
+    <style name="Theme.VaniGo" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/marigold</item>
+        <item name="android:statusBarColor">@color/indigo</item>
+        <item name="android:navigationBarColor">@color/indigo</item>
+    </style>
+</resources>

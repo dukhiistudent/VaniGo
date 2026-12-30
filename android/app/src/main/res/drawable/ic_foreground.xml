@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Kept inside the middle 66dp, which every phone shows. -->
+    <group android:scaleX="1.25" android:scaleY="1.25" android:translateX="24" android:translateY="24">
+        <path android:pathData="M12,8 Q36,24 12,40" android:strokeColor="#FFB81C" android:strokeWidth="4.5" android:strokeLineCap="round" />
+        <path android:pathData="M12,8 V40" android:strokeColor="#FFFFFF" android:strokeWidth="1.8" />
+        <path android:pathData="M9,24 H37 M31,17 L39,24 L31,31" android:strokeColor="#FFFFFF" android:strokeWidth="4" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    </group>
+</vector>

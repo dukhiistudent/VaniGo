@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.dukhiistudent.vanigo",
+      "sha256_cert_fingerprints": ["84:BF:05:7E:DA:36:0E:B9:0A:EF:48:92:A3:FA:00:E4:38:AB:A0:55:F4:1E:B8:32:34:4A:91:64:B5:AE:D6:7F"]
+    }
+  }
+]

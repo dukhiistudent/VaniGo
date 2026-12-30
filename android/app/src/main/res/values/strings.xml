@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VaniGo</string>
+    <string name="host" translatable="false">vani-go.vercel.app</string>
+    <string name="start_url" translatable="false">https://vani-go.vercel.app/learn</string>
+    <string name="asset_statements" translatable="false">[{ \"relation\": [\"delegate_permission/common.handle_all_urls\"], \"target\": { \"namespace\": \"web\", \"site\": \"https://vani-go.vercel.app\" } }]</string>
+</resources>
