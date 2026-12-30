@@ -1,37 +1,11 @@
 "use client";
-
-import Image from "next/image";
+import type { LucideIcon } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-
-import { Button } from "@/components/ui/button";
-
-type SidebarItemProps = {
-  label: string;
-  iconSrc: string;
-  href: string;
-};
-
-export const SidebarItem = ({ label, iconSrc, href }: SidebarItemProps) => {
+import { cn } from "@/lib/utils";
+type SidebarItemProps = { label: string; icon: LucideIcon; href: string };
+export const SidebarItem = ({ label, icon: Icon, href }: SidebarItemProps) => {
   const pathname = usePathname();
-  const isActive = pathname === href;
-
-  return (
-    <Button
-      variant={isActive ? "sidebarOutline" : "sidebar"}
-      className="h-[52px] justify-start"
-      asChild
-    >
-      <Link href={href} prefetch>
-        <Image
-          src={iconSrc}
-          alt={label}
-          className="mr-5"
-          height={32}
-          width={32}
-        />
-        {label}
-      </Link>
-    </Button>
-  );
+  const isActive = pathname === href || (href !== "/learn" && pathname.startsWith(`${href}/`));
+  return <Link href={href} prefetch aria-current={isActive ? "page" : undefined} className={cn("vanigo-nav-item", isActive && "vanigo-nav-item-active")}><Icon size={19} strokeWidth={2.1} /><span>{label}</span></Link>;
 };
