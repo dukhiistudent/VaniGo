@@ -30,7 +30,7 @@ RECORD
 11. If a request fails, retry it once, then note it and move on. If ElevenLabs refuses a voice because of my plan, or credits run low, stop and tell me. Don't switch to another voice.
 
 FINISH
-12. Run `pnpm voices:sync`. This switches the new voices on. It should report no clips that match no lesson line.
+12. Run `pnpm voices:sync`. This switches the new voices on. It will mention 2 old clips that match no lesson line, which is normal. If it says more than 2, a file name is wrong, so fix it.
 13. Run `pnpm build`. Fix anything your changes broke.
 14. Commit only `public/voice`, `content/voice.json` and `scripts/voices/voice-script.json` to the same branch, then push.
 15. Tell me which units are finished, how many credits you used, what is left, and any lines that sounded wrong so I can check them.
