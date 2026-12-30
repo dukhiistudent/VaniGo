@@ -70,6 +70,8 @@
 .nav-link:hover { background: rgb(255 255 255 / .1); color: #fff; }
 .nav-link[aria-current] { background: var(--marigold); color: var(--ink); }
 .nav-user { margin-top: auto; padding: 20px 24px; }
+.nav-user p { margin: 0 0 10px; color: #dcd8f5; font-size: 16px; line-height: 1.35; } .nav-user .btn { width: 100%; padding-inline: 10px; font-size: 17px; } .nav-user .link { display: block; margin: 12px auto 0; color: #fff; }
+.btn-small { min-height: 38px; padding: 4px 14px 2px; border-radius: 12px; font-size: 15.5px; }
 .main { min-width: 0; padding-left: 10px; }
 .topbar { display: none; }
 .columns { display: grid; grid-template-columns: minmax(0, 1fr) 316px; }

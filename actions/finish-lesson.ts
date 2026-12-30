@@ -9,6 +9,7 @@ import { getDone, getLearner } from "@/db/queries";
 import { dailyActivity, learners, lessonProgress, wordStats } from "@/db/schema";
 import { path, units } from "@/lib/course";
 import { addDays, getToday } from "@/lib/day";
+import { endGuest, startGuest } from "@/lib/guest";
 import { letterGroups } from "@/lib/letters";
 import { baseXp } from "@/lib/lesson/generate";
 import { isOpen } from "@/lib/lesson/access";
@@ -21,14 +22,15 @@ const cleanWords = (list: unknown) => [...new Set(Array.isArray(list) ? list.fil
 const count = (n: unknown, max: number) => Math.min(max, Math.max(0, Math.floor(Number(n) || 0)));
 
 export const finishLesson = async (result: Result) => {
-  const { userId } = await auth();
-  if (!userId) throw new Error("Please sign in again.");
-
   const id = String(result.lessonId);
   const done = await getDone();
   if (!isOpen(id, done)) throw new Error("This lesson is still locked.");
 
+  const { userId: accountId } = await auth();
   const learner = await getLearner();
+  const userId = accountId ?? (await startGuest());
+  if (accountId) await endGuest();
+  else await db.insert(learners).values({ userId, name: "Guest" }).onConflictDoNothing();
   const today = await getToday();
   const total = count(result.total, 60);
   const mistakes = count(result.mistakes, 200);
@@ -74,5 +76,5 @@ export const finishLesson = async (result: Result) => {
   ]);
 
   for (const page of ["/learn", "/letters", "/practice", "/quests", "/leaderboard"]) revalidatePath(page);
-  return { xp, bonus, accuracy, streak, newDay: learner.lastDay !== today };
+  return { xp, bonus, accuracy, streak, newDay: learner.lastDay !== today, guest: !accountId };
 };

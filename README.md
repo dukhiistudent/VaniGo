@@ -12,6 +12,7 @@ This repository is based on [Lingo by Sanidhya Kumar Verma](https://github.com/s
 - **Letters.** Nine lessons teach Devanagari by tracing, sound and vowel signs.
 - **Many kinds of exercise.** Picture cards, word tiles, typing, matching, fill in the blank, conversations, listening, stories, a timed matching game, legendary levels and jump-ahead tests.
 - **Animated characters.** 24 original SVG characters react to every answer.
+- **Play as a guest.** No account is needed. Progress is kept for that browser and moves into an account when someone signs up.
 - **Streaks, XP, daily quests and a weekly leaderboard.** There are no hearts and nothing to buy.
 
 The sentences are original learning material, apart from one short quotation from Valmiki in the last unit. Have a qualified Sanskrit teacher review the content before a public launch.
@@ -41,6 +42,7 @@ Lessons are plain text files in `content/course`. After changing one, run `pnpm 
 
 - `public/sfx` holds the sound effects.
 - `public/voice` holds recorded Sanskrit, listed in `content/voice.json`. Lines with no recording use the device's Hindi or Sanskrit voice if it has one. Listening exercises only use recorded lines.
+- To record more lines, run `pnpm voices:script` for the list and follow [scripts/voices/PROMPT.md](./scripts/voices/PROMPT.md).
 - Voices and four of the sound effects were made with [ElevenLabs](https://elevenlabs.io). Its free plan requires attribution and does not allow commercial use.
 
 ## License and attribution

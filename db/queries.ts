@@ -1,26 +1,41 @@
 import { cache } from "react";
 
 import { auth, currentUser } from "@clerk/nextjs/server";
-import { and, desc, eq, gt, gte, lte, sql } from "drizzle-orm";
+import { and, desc, eq, gt, gte, lte, notLike, sql } from "drizzle-orm";
 
 import { addDays, getToday } from "@/lib/day";
+import { getGuestId, GUEST } from "@/lib/guest";
 
 import db from "./drizzle";
+import { mergeGuest } from "./merge-guest";
 import { dailyActivity, learners, lessonProgress, wordStats } from "./schema";
 
-/** The signed-in learner. Creates their row the first time they visit. */
-export const getLearner = cache(async () => {
-  const { userId } = await auth.protect();
-  const found = await db.query.learners.findFirst({ where: eq(learners.userId, userId) });
-  if (found) return found;
+const findLearner = (id: string) => db.query.learners.findFirst({ where: eq(learners.userId, id) });
 
-  const user = await currentUser();
-  const [created] = await db
-    .insert(learners)
-    .values({ userId, name: user?.firstName || "Learner", imageSrc: user?.imageUrl || "/mascot.svg" })
-    .onConflictDoUpdate({ target: learners.userId, set: { name: user?.firstName || "Learner" } })
-    .returning();
-  return created;
+/**
+ * The person using the app: an account, or a guest. Accounts get a row on their
+ * first visit. Guests only get one when they finish a lesson, so people who
+ * just look around leave nothing behind.
+ */
+export const getLearner = cache(async (): Promise<typeof learners.$inferSelect & { guest: boolean }> => {
+  const { userId } = await auth();
+  const guestId = await getGuestId();
+  if (!userId) {
+    const found = guestId ? await findLearner(guestId) : undefined;
+    return { ...(found ?? { userId: guestId ?? "", name: "Guest", imageSrc: "/mascot.svg", xp: 0, streak: 0, longestStreak: 0, lastDay: null, createdAt: new Date() }), guest: true };
+  }
+
+  let account = await findLearner(userId);
+  if (!account) {
+    const user = await currentUser();
+    [account] = await db
+      .insert(learners)
+      .values({ userId, name: user?.firstName || "Learner", imageSrc: user?.imageUrl || "/mascot.svg" })
+      .onConflictDoUpdate({ target: learners.userId, set: { name: user?.firstName || "Learner" } })
+      .returning();
+  }
+  if (guestId && (await mergeGuest(guestId, userId))) account = (await findLearner(userId)) ?? account;
+  return { ...account, guest: false };
 });
 
 export const getProgress = cache(async () => {
@@ -39,7 +54,7 @@ export const getStats = cache(async () => {
   });
   const alive = learner.lastDay === today || learner.lastDay === addDays(today, -1);
   return {
-    name: learner.name,
+    guest: learner.guest,
     xp: learner.xp,
     streak: alive ? learner.streak : 0,
     longestStreak: learner.longestStreak,
@@ -61,7 +76,7 @@ export const getWeakWords = cache(async (): Promise<string[]> => {
   return rows.map((r) => r.word);
 });
 
-/** XP earned over the last seven days, top 30 learners. */
+/** XP earned over the last seven days, top 30 accounts. Guests are left out. */
 export const getLeaderboard = cache(async () => {
   const learner = await getLearner();
   const today = await getToday();
@@ -70,7 +85,7 @@ export const getLeaderboard = cache(async () => {
     .select({ userId: learners.userId, name: learners.name, imageSrc: learners.imageSrc, xp: total })
     .from(dailyActivity)
     .innerJoin(learners, eq(learners.userId, dailyActivity.userId))
-    .where(and(gte(dailyActivity.day, addDays(today, -6)), lte(dailyActivity.day, addDays(today, 1))))
+    .where(and(notLike(learners.userId, `${GUEST}%`), gte(dailyActivity.day, addDays(today, -6)), lte(dailyActivity.day, addDays(today, 1))))
     .groupBy(learners.userId)
     .orderBy(desc(total))
     .limit(30);

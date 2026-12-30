@@ -12,7 +12,9 @@
     "format:fix": "prettier --write .",
     "db:studio": "drizzle-kit studio",
     "db:push": "drizzle-kit push",
-    "course:build": "node scripts/course/build-course.mjs"
+    "course:build": "node scripts/course/build-course.mjs",
+    "voices:script": "tsx scripts/voices/script.ts",
+    "voices:sync": "tsx scripts/voices/script.ts sync"
   },
   "dependencies": {
     "@clerk/nextjs": "^7.9.25",

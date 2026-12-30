@@ -8,8 +8,8 @@ export default async function MainLayout({ children }: PropsWithChildren) {
   const stats = await getStats();
   return (
     <div className="shell">
-      <Nav />
-      <div className="main"><div className="topbar"><StatRow stats={stats} /><UserMenu /></div>{children}</div>
+      <Nav guest={stats.guest} />
+      <div className="main"><div className="topbar"><StatRow stats={stats} /><UserMenu guest={stats.guest} /></div>{children}</div>
     </div>
   );
 }

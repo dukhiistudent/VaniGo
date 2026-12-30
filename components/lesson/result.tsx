@@ -41,6 +41,7 @@ export const Result = ({ who, title, back, again, result }: Props) => {
           <div className="stat-streak"><dt>Day streak</dt><dd>{saved ? saved.streak : "…"}</dd></div>
         </dl>
       )}
+      {saved?.guest && saved.newDay && <p className="result-note">Your progress is saved in this browser. Make a free account from the map to keep it everywhere.</p>}
       {saved && saved.bonus > 0 && <p className="result-note">No mistakes. That’s {saved.bonus} bonus XP.</p>}
       <div className="result-actions">
         {again && <a href={again} className="btn btn-plain">Play again</a>}
