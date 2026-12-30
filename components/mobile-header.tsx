@@ -1,9 +1,10 @@
+import Image from "next/image";
+import Link from "next/link";
 import { MobileSidebar } from "./mobile-sidebar";
-
-export const MobileHeader = () => {
-  return (
-    <nav className="fixed top-0 z-50 flex h-[50px] w-full items-center border-b bg-green-500 px-4 lg:hidden">
-      <MobileSidebar />
-    </nav>
-  );
-};
+export const MobileHeader = () => (
+  <nav className="vanigo-mobile-header lg:hidden">
+    <MobileSidebar />
+    <Link href="/learn" className="vanigo-mobile-brand"><Image src="/vanigo-mark.svg" alt="" width={29} height={29} />VaniGo</Link>
+    <span className="w-[39px]" aria-hidden />
+  </nav>
+);
