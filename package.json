@@ -1,5 +1,5 @@
 {
-  "name": "duolingo-clone",
+  "name": "vanigo",
   "version": "1.0.1",
   "private": true,
   "scripts": {
@@ -12,7 +12,8 @@
     "format:fix": "prettier --write .",
     "db:studio": "drizzle-kit studio",
     "db:push": "drizzle-kit push",
-    "db:prod": "tsx ./scripts/prod.ts"
+    "db:prod": "tsx ./scripts/prod.ts",
+    "db:seed:vanigo": "tsx ./scripts/prod.ts"
   },
   "dependencies": {
     "@clerk/nextjs": "^7.9.25",
@@ -65,50 +66,28 @@
     "email": "sanidhyyy@gmail.com",
     "url": "https://github.com/sanidhyy"
   },
-  "description": "Interactive platform for language learning with lessons, quizzes, and progress tracking.",
+  "description": "A story-led Sanskrit learning platform for English speakers, inspired by the Ramayana.",
   "keywords": [
-    "reactjs",
+    "vanigo",
+    "learn-sanskrit",
+    "sanskrit-learning",
+    "ramayana",
+    "language-learning",
     "nextjs",
-    "vercel",
     "react",
-    "duolingo-clone",
-    "learn-language",
-    "shadcn",
-    "shadcn-ui",
-    "radix-ui",
-    "cn",
-    "clsx",
-    "lingo",
-    "postgresql",
-    "sonner",
-    "drizzle",
-    "zustand",
-    "mysql",
-    "lucide-react",
-    "clerk-themes",
-    "clerk",
-    "postcss",
-    "prettier",
-    "react-dom",
-    "tailwindcss",
-    "tailwindcss-animate",
-    "ui/ux",
-    "js",
-    "javascript",
     "typescript",
-    "eslint",
-    "html",
-    "css"
+    "postgresql",
+    "drizzle",
+    "clerk"
   ],
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/sanidhyy/duolingo-clone.git"
+    "url": "https://github.com/dukhiistudent/VaniGo.git"
   },
-  "homepage": "https://github.com/sanidhyy/duolingo-clone#readme",
+  "homepage": "https://github.com/dukhiistudent/VaniGo",
   "bugs": {
-    "url": "https://github.com/sanidhyy/duolingo-clone/issues",
-    "email": "sanidhyyy@gmail.com"
+    "url": "https://github.com/dukhiistudent/VaniGo/issues"
   },
   "funding": [
     {
