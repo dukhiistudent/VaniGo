@@ -9,7 +9,7 @@ BEGIN
   CREATE TYPE "type" AS ENUM ('SELECT', 'ASSIST');
 EXCEPTION
   WHEN duplicate_object THEN NULL;
-END
+END;
 $;
 
 CREATE TABLE IF NOT EXISTS courses (
