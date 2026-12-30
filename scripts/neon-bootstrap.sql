@@ -10,7 +10,7 @@ BEGIN
 EXCEPTION
   WHEN duplicate_object THEN NULL;
 END
-$$;
+$;
 
 CREATE TABLE IF NOT EXISTS courses (
   id SERIAL PRIMARY KEY,
@@ -183,7 +183,7 @@ BEGIN
       END LOOP;
     END LOOP;
   END LOOP;
-END
+END;
 $vanigo_seed$;
 
 SELECT
