@@ -17,7 +17,12 @@ const CoursesPage = async () => {
 
   return (
     <div className="mx-auto h-full max-w-[912px] px-3">
-      <h1 className="text-2xl font-bold text-neutral-700">Language Courses</h1>
+      <h1 className="text-2xl font-bold text-neutral-700">
+        Your Sanskrit journey
+      </h1>
+      <p className="mt-2 mb-6 text-sm text-neutral-500">
+        Choose the story-led course and continue learning one lesson at a time.
+      </p>
 
       <List courses={courses} activeCourseId={userProgress?.activeCourseId} />
     </div>
