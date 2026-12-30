@@ -9,6 +9,8 @@ export default defineConfig({
   schema: "./db/schema.ts",
   out: "./drizzle",
   dialect: "postgresql",
+  // Leave tables from the older version of the app alone.
+  tablesFilter: ["vg_*"],
   dbCredentials: {
     url: process.env.DATABASE_URL,
   },

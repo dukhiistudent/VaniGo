@@ -1,0 +1,208 @@
+@section bala | बालकाण्डम् | Bāla Kāṇḍa | The Beginning | A1
+# अयोध्या | The City of Ayodhya | Meet the royal family and make your first sentences.
+> Sanskrit nouns have a gender
+Words ending in **-aḥ** are usually masculine: रामः. Words ending in **-ā** are usually feminine: सीता. Words ending in **-am** are usually neuter: नगरम्.
+"This" changes to match: एषः रामः, एषा सीता, एतत् नगरम्.
+Sanskrit has no words for "a" or "the", and **अस्ति** (is) can be left out. एषः रामः already means "This is Rama."
+w रामः | Rama | 🏹
+w सीता | Sita | 🌺
+w राजा | king | 👑
+w नगरम् | city | 🏙️
+w पुत्रः | son | 👦
+w माता | mother | 👩
+w पिता | father | 👨
+w भ्राता | brother | 👬
+w गृहम् | house | 🏠
+w बालकः | boy | 🧒
+w बालिका | girl | 👧
+w अस्ति | is |
+s एषः रामः | This is Rama
+s एषा सीता | This is Sita
+s एतत् नगरम् अस्ति | This is a city
+s अयोध्या नगरम् अस्ति | Ayodhya is a city
+s दशरथः राजा अस्ति | Dasharatha is a king
+s रामः पुत्रः अस्ति | Rama is a son
+s रामः बालकः अस्ति | Rama is a boy
+s सीता बालिका अस्ति | Sita is a girl
+s एषा माता | This is the mother
+s एषः पिता | This is the father
+s लक्ष्मणः भ्राता अस्ति | Lakshmana is a brother
+s एतत् गृहम् | This is a house
+s कौसल्या माता अस्ति | Kausalya is a mother
+s एषः राजा दशरथः | This is King Dasharatha
+d [एषः/एषा/एतत्] रामः | This is Rama
+d [एषा/एषः/एतत्] सीता | This is Sita
+d [एतत्/एषः/एषा] नगरम् | This is a city
+d दशरथः [राजा/माता/बालिका] अस्ति | Dasharatha is a king
+d अयोध्या [नगरम्/बालकः/पिता] अस्ति | Ayodhya is a city
+c rama | कः एषः ? | Who is this? | एषः लक्ष्मणः | This is Lakshmana | एतत् गृहम् | अयोध्या नगरम्
+c lakshmana | एषा का ? | Who is she? | एषा सीता | This is Sita | एषः पिता | एतत् नगरम्
+c sita | किम् एतत् ? | What is this? | एतत् गृहम् | This is a house | एषः रामः | एषा माता
+t Welcome to Ayodhya
+l n | एतत् नगरम् अस्ति । | This is a city.
+l n | नगरम् अयोध्या अस्ति । | The city is Ayodhya.
+l n | दशरथः राजा अस्ति । | Dasharatha is the king.
+q What is Ayodhya? | A city | A king | A river
+l rama | नमस्ते ! अहं रामः । | Hello! I am Rama.
+l rama | दशरथः पिता अस्ति । | Dasharatha is my father.
+l lakshmana | नमस्ते ! अहं लक्ष्मणः । | Hello! I am Lakshmana.
+l rama | लक्ष्मणः भ्राता अस्ति । | Lakshmana is my brother.
+q Who is Rama's father? | Dasharatha | Lakshmana | Sita
+q Who is Lakshmana? | Rama's brother | Rama's father | The king
+
+# आश्रमः | The Guru's Ashram | Rama and Lakshmana go to school. Learn your first verbs.
+> Verbs ending in -ति
+For "he", "she" or "it", present-tense verbs end in **-ति**: पठति (reads), वदति (speaks).
+**सः** is "he" and **सा** is "she". The same form covers "reads" and "is reading".
+To say "not", put **न** before the verb: सः न वदति, "he does not speak".
+**च** (and) comes *after* the word it joins.
+w गुरुः | teacher | 🧙
+w शिष्यः | student | 🧑‍🎓
+w पठति | reads | 📖
+w लिखति | writes | ✍️
+w वदति | speaks | 🗣️
+w पश्यति | sees | 👀
+w गच्छति | goes | 🚶
+w आगच्छति | comes | 👋
+w खादति | eats | 🍽️
+w पिबति | drinks | 🥤
+w हसति | laughs | 😄
+w शृणोति | listens | 👂
+s सः पठति | He reads
+s सा लिखति | She writes
+s गुरुः वदति | The teacher speaks
+s शिष्यः शृणोति | The student listens
+s रामः पठति लक्ष्मणः च लिखति | Rama reads and Lakshmana writes
+s बालकः हसति | The boy laughs
+s रामः पश्यति | Rama sees
+s गुरुः आगच्छति | The teacher comes
+s शिष्यः गच्छति | The student goes
+s सीता हसति | Sita laughs
+s बालिका पिबति | The girl drinks
+s बालकः खादति | The boy eats
+s सः न वदति | He does not speak
+s रामः न हसति | Rama does not laugh
+d रामः [पठति/पिबति/खादति] | Rama reads
+d [सः/सा/एतत्] लिखति | He writes
+d शिष्यः [न/च/एषा] वदति | The student does not speak
+d गुरुः [आगच्छति/गच्छति/हसति] | The teacher comes
+d [सा/सः/एतत्] हसति | She laughs
+c guru | कः पठति ? | Who is reading? | रामः पठति | Rama is reading | एतत् नगरम् | सीता माता अस्ति
+c guru | लक्ष्मणः किं करोति ? | What is Lakshmana doing? | सः लिखति | He is writing | सा सीता | सः राजा
+c rama | का हसति ? | Who (she) is laughing? | सीता हसति | Sita is laughing | गुरुः वदति | एषः पिता
+t The Teacher Asks
+l n | एषः गुरुः वसिष्ठः । | This is the teacher Vasishtha.
+l n | गुरुः वदति । शिष्यः शृणोति । | The teacher speaks. The student listens.
+l guru | कः हसति ? | Who is laughing?
+l rama | लक्ष्मणः हसति । | Lakshmana is laughing.
+q Who is laughing? | Lakshmana | Rama | The teacher
+l guru | रामः किं करोति ? | What is Rama doing?
+l lakshmana | रामः पठति । सः न हसति । | Rama is reading. He is not laughing.
+l n | गुरुः हसति । | The teacher laughs.
+q What is Rama doing? | Reading | Laughing | Writing
+q What happens at the end? | The teacher laughs | Rama leaves | Lakshmana cries
+
+# वनम् | Into the Forest | Vishvamitra leads the brothers into danger. Say who does what to whom.
+> The -म् ending: who receives the action
+In रामः लक्ष्मणं पश्यति, "Rama sees Lakshmana", the ending **-म्** marks the one being seen.
+It also marks where you are going: वनं गच्छति, "goes **to** the forest".
+Before a consonant, final **म्** is written as a dot: वनम् but वनं गच्छति. Because the endings show each word's job, word order is flexible.
+w वनम् | forest | 🌲
+w फलम् | fruit | 🍎
+w जलम् | water | 💧
+w वृक्षः | tree | 🌳
+w नदी | river | 🏞️
+w मार्गः | path | 🛤️
+w बाणः | arrow | ↗️
+w धनुः | bow | 🏹
+w राक्षसी | demoness | 👹
+w नयति | leads | 🧭
+w रक्षति | protects | 🛡️
+w क्षिपति | throws | 🤾
+s रामः वनं गच्छति | Rama goes to the forest
+s सः जलं पिबति | He drinks water
+s लक्ष्मणः फलं खादति | Lakshmana eats a fruit
+s गुरुः मार्गं पश्यति | The teacher sees the path
+s विश्वामित्रः रामं नयति | Vishvamitra leads Rama
+s रामः नदीं पश्यति | Rama sees the river
+s रामः बाणं क्षिपति | Rama throws an arrow | Rama shoots an arrow
+s रामः वनं रक्षति | Rama protects the forest
+s राक्षसी वृक्षं क्षिपति | The demoness throws a tree
+s रामः राक्षसीं पश्यति | Rama sees the demoness
+s लक्ष्मणः जलम् आनयति | Lakshmana brings water
+s शिष्यः गृहं न गच्छति | The student does not go home
+s गुरुः रामं पश्यति | The teacher sees Rama
+s रामः गुरुं पश्यति | Rama sees the teacher
+d लक्ष्मणः [रामं/रामः/सीता] पश्यति | Lakshmana sees Rama
+d रामः [नदीं/नदी/माता] पश्यति | Rama sees the river
+d [गुरुः/गुरुं/रामं] वदति | The teacher speaks
+d सः [जलं/वनं/मार्गं] पिबति | He drinks water
+d रामः वनं [रक्षति/खादति/पिबति] | Rama protects the forest
+c guru | रामः कुत्र गच्छति ? | Where is Rama going? | रामः वनं गच्छति | Rama is going to the forest | रामः राजा अस्ति | सा फलं खादति
+c rama | लक्ष्मणः किं खादति ? | What is Lakshmana eating? | सः फलं खादति | He is eating a fruit | सः जलं पिबति | सा हसति
+c lakshmana | कः बाणं क्षिपति ? | Who is shooting an arrow? | रामः बाणं क्षिपति | Rama is shooting an arrow | सीता गृहं गच्छति | एतत् वनम् अस्ति
+t The Demoness Tataka
+l n | विश्वामित्रः नगरम् आगच्छति । | Vishvamitra comes to the city.
+l n | सः रामं लक्ष्मणं च नयति । | He leads Rama and Lakshmana away.
+l guru | एतत् वनं पश्य । | Look at this forest.
+q Who comes to the city? | Vishvamitra | Tataka | Dasharatha
+l guru | राम ! राक्षसी आगच्छति । | Rama! The demoness is coming.
+l n | राक्षसी वृक्षं क्षिपति । | The demoness throws a tree.
+l lakshmana | राम ! बाणं क्षिप ! | Rama! Shoot an arrow!
+l n | रामः बाणं क्षिपति । राक्षसी पतति । | Rama shoots an arrow. The demoness falls.
+q What does the demoness throw? | A tree | A stone | An arrow
+l guru | साधु राम ! त्वं वनं रक्षसि । | Well done, Rama! You protect the forest.
+q Why is the teacher pleased? | Rama protects the forest | Rama brings fruit | Rama goes home
+
+# मिथिला | The Great Bow | In Mithila, Rama wins Sita's hand. Say whose is whose.
+> Whose is it? The endings -स्य and -याः
+**-स्य** works like English 's for most masculine and neuter words: रामस्य धनुः, "Rama's bow".
+Feminine words in -ā take **-याः**: सीतायाः पतिः, "Sita's husband".
+Learn these three whole: **मम** (my), **तव** (your), **तस्य** (his).
+Adjectives match their noun: रामः बलवान्, सीता सुन्दरी, धनुः महत्.
+w पुत्री | daughter | 👧
+w पतिः | husband | 🤵
+w पत्नी | wife | 👰
+w माला | garland | 💐
+w नाम | name | 📛
+w मम | my |
+w तव | your |
+w तस्य | his |
+w बलवान् | strong | 💪
+w सुन्दरी | beautiful | ✨
+w महत् | big | 🐘
+w आनयति | brings | 📦
+s सीता जनकस्य पुत्री अस्ति | Sita is Janaka's daughter
+s एतत् शिवस्य धनुः अस्ति | This is Shiva's bow
+s धनुः महत् अस्ति | The bow is big
+s रामः बलवान् अस्ति | Rama is strong
+s सीता सुन्दरी अस्ति | Sita is beautiful
+s मम नाम रामः | My name is Rama
+s तव नाम किम् ? | What is your name?
+s रामः दशरथस्य पुत्रः अस्ति | Rama is Dasharatha's son
+s सीता रामस्य पत्नी अस्ति | Sita is Rama's wife
+s रामः सीतायाः पतिः अस्ति | Rama is Sita's husband
+s लक्ष्मणः मम भ्राता अस्ति | Lakshmana is my brother
+s तस्य नाम जनकः | His name is Janaka
+s सीता मालाम् आनयति | Sita brings a garland
+s विश्वामित्रः रामस्य गुरुः अस्ति | Vishvamitra is Rama's teacher
+d सीता [जनकस्य/जनकः/जनकं] पुत्री अस्ति | Sita is Janaka's daughter
+d एतत् [रामस्य/रामः/रामं] धनुः | This is Rama's bow
+d रामः [सीतायाः/सीता/सीतां] पतिः अस्ति | Rama is Sita's husband
+d रामः [बलवान्/सुन्दरी/महत्] अस्ति | Rama is strong
+d [मम/तव/तस्य] नाम सीता | My name is Sita
+c sita | तव नाम किम् ? | What is your name? | मम नाम रामः | My name is Rama | तस्य नाम जनकः | एतत् मम गृहम्
+c rama | सीता कस्य पुत्री अस्ति ? | Whose daughter is Sita? | सीता जनकस्य पुत्री अस्ति | Sita is Janaka's daughter | सीता मालाम् आनयति | सीता सुन्दरी अस्ति
+c guru | एतत् कस्य धनुः अस्ति ? | Whose bow is this? | एतत् शिवस्य धनुः अस्ति | This is Shiva's bow | धनुः महत् अस्ति | सः धनुः पश्यति
+t The Bow of Shiva
+l janaka | एतत् शिवस्य धनुः अस्ति । | This is Shiva's bow.
+l janaka | कः बलवान् अस्ति ? | Who is strong?
+l n | राजा आगच्छति । सः धनुः न उत्थापयति । | A king comes. He does not lift the bow.
+q Whose bow is it? | Shiva's | Rama's | Janaka's
+l guru | राम ! धनुः पश्य । | Rama! Look at the bow.
+l n | रामः धनुः उत्थापयति । धनुः भग्नम् अस्ति ! | Rama lifts the bow. The bow is broken!
+q What happens to the bow? | It breaks | It disappears | A king takes it
+l janaka | साधु ! सीता तव पत्नी अस्ति । | Well done! Sita is your wife.
+l n | सीता मालाम् आनयति । | Sita brings the garland.
+l sita | रामः मम पतिः अस्ति । | Rama is my husband.
+q What does Sita bring? | A garland | A bow | Water

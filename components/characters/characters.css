@@ -1,0 +1,46 @@
+/* Character animation. Every joint turns around a fixed point in the drawing. */
+.ch { display: block; height: auto; }
+.ch g { transform-box: view-box; }
+.ch-body, .ch-jump { transform-origin: 100px 240px; }
+.ch-head { transform-origin: 100px 122px; transition: transform .35s cubic-bezier(.3,1.5,.5,1); }
+.ch-arm { transition: transform .4s cubic-bezier(.3,1.6,.5,1); }
+.ch-arm-l { transform-origin: 66px 134px; }
+.ch-arm-r { transform-origin: 134px 134px; }
+.ch-eyes { transform-origin: 100px 78px; animation: ch-blink 4.6s infinite; }
+.ch-brows { transition: transform .25s; }
+.ch-tail { transform-box: view-box; transform-origin: 132px 206px; animation: ch-tail 3.2s ease-in-out infinite; }
+.ch-shadow { transform-box: view-box; transform-origin: 100px 243px; }
+.ch-body { animation: ch-breathe 3.4s ease-in-out infinite; }
+.ch-idle .ch-head { animation: ch-sway 5.2s ease-in-out infinite; }
+
+.ch-talk .ch-head { animation: ch-nod 1.1s ease-in-out infinite; }
+.ch-talk .ch-arm-r { animation: ch-gesture 1.5s ease-in-out infinite; }
+.ch-mouth { transform-box: fill-box; transform-origin: center; animation: ch-speak .28s ease-in-out infinite alternate; }
+.ch-talk .ch-smile { opacity: 0; }
+
+.ch-happy .ch-jump { animation: ch-jump .62s cubic-bezier(.3,.1,.4,1) 3; }
+.ch-happy .ch-shadow { animation: ch-shadow .62s cubic-bezier(.3,.1,.4,1) 3; }
+.ch-happy .ch-arm-l { transform: rotate(84deg); }
+.ch-happy .ch-arm-r { transform: rotate(-92deg); }
+.ch-happy .ch-brows { transform: translateY(-4px); }
+
+.ch-sad .ch-head { transform: translateY(7px) rotate(-7deg); animation: none; }
+.ch-sad .ch-brows { transform: translateY(3px); }
+.ch-sad .ch-arm-l { transform: rotate(-9deg); }
+.ch-sad .ch-arm-r { transform: rotate(9deg); }
+.ch-sad .ch-body { animation-duration: 5s; }
+
+@keyframes ch-blink { 0%, 93%, 100% { transform: scaleY(1); } 96% { transform: scaleY(.08); } }
+@keyframes ch-breathe { 50% { transform: scale(1.012, .982); } }
+@keyframes ch-sway { 0%, 100% { transform: rotate(-1.6deg); } 50% { transform: rotate(1.8deg) translateY(1px); } }
+@keyframes ch-nod { 0%, 100% { transform: rotate(-2deg); } 50% { transform: rotate(3deg) translateY(2px); } }
+@keyframes ch-gesture { 0%, 100% { transform: rotate(-38deg); } 50% { transform: rotate(-62deg); } }
+@keyframes ch-speak { from { transform: scaleY(.25); } to { transform: scaleY(1); } }
+@keyframes ch-jump { 0%, 100% { transform: scale(1.05, .92); } 45% { transform: translateY(-26px) scale(.97, 1.05); } }
+@keyframes ch-shadow { 0%, 100% { transform: scale(1); } 45% { transform: scale(.66); } }
+@keyframes ch-tail { 50% { transform: rotate(-9deg); } }
+
+.ch-still *, .ch-still { animation: none !important; transition: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  .ch *, .ch { animation: none !important; transition: none !important; }
+}

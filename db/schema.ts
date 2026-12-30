@@ -1,161 +1,77 @@
-import { relations } from "drizzle-orm";
 import {
   boolean,
+  date,
+  index,
   integer,
-  pgEnum,
   pgTable,
-  serial,
+  primaryKey,
   text,
   timestamp,
-  unique,
 } from "drizzle-orm/pg-core";
 
-import { MAX_HEARTS } from "@/constants";
+/**
+ * The course itself lives in content/course. The database only stores what
+ * each learner has done. Every table name starts with "vg_" (see drizzle.config).
+ */
 
-export const courses = pgTable("courses", {
-  id: serial("id").primaryKey(),
-  title: text("title").notNull(),
-  imageSrc: text("image_src").notNull(),
-});
-
-export const coursesRelations = relations(courses, ({ many }) => ({
-  userProgress: many(userProgress),
-  units: many(units),
-}));
-
-export const units = pgTable("units", {
-  id: serial("id").primaryKey(),
-  title: text("title").notNull(), // Unit 1
-  description: text("description").notNull(), // Learn the basics of spanish
-  courseId: integer("course_id")
-    .references(() => courses.id, {
-      onDelete: "cascade",
-    })
-    .notNull(),
-  order: integer("order").notNull(),
-});
-
-export const unitsRelations = relations(units, ({ many, one }) => ({
-  course: one(courses, {
-    fields: [units.courseId],
-    references: [courses.id],
-  }),
-  lessons: many(lessons),
-}));
-
-export const lessons = pgTable("lessons", {
-  id: serial("id").primaryKey(),
-  title: text("title").notNull(),
-  unitId: integer("unit_id")
-    .references(() => units.id, {
-      onDelete: "cascade",
-    })
-    .notNull(),
-  order: integer("order").notNull(),
-});
-
-export const lessonsRelations = relations(lessons, ({ one, many }) => ({
-  unit: one(units, {
-    fields: [lessons.unitId],
-    references: [units.id],
-  }),
-  challenges: many(challenges),
-}));
-
-export const challengesEnum = pgEnum("type", ["SELECT", "ASSIST"]);
-
-export const challenges = pgTable("challenges", {
-  id: serial("id").primaryKey(),
-  lessonId: integer("lesson_id")
-    .references(() => lessons.id, {
-      onDelete: "cascade",
-    })
-    .notNull(),
-  type: challengesEnum("type").notNull(),
-  question: text("question").notNull(),
-  order: integer("order").notNull(),
-});
-
-export const challengesRelations = relations(challenges, ({ one, many }) => ({
-  lesson: one(lessons, {
-    fields: [challenges.lessonId],
-    references: [lessons.id],
-  }),
-  challengeOptions: many(challengeOptions),
-  challengeProgress: many(challengeProgress),
-}));
-
-export const challengeOptions = pgTable("challenge_options", {
-  id: serial("id").primaryKey(),
-  challengeId: integer("challenge_id")
-    .references(() => challenges.id, {
-      onDelete: "cascade",
-    })
-    .notNull(),
-  text: text("text").notNull(),
-  correct: boolean("correct").notNull(),
-  imageSrc: text("image_src"),
-  audioSrc: text("audio_src"),
-});
-
-export const challengeOptionsRelations = relations(
-  challengeOptions,
-  ({ one }) => ({
-    challenge: one(challenges, {
-      fields: [challengeOptions.challengeId],
-      references: [challenges.id],
-    }),
-  })
-);
-
-export const challengeProgress = pgTable(
-  "challenge_progress",
-  {
-    id: serial("id").primaryKey(),
-    userId: text("user_id").notNull(),
-    challengeId: integer("challenge_id")
-      .references(() => challenges.id, {
-        onDelete: "cascade",
-      })
-      .notNull(),
-    completed: boolean("completed").notNull().default(false),
-  },
-  (t) => [unique().on(t.userId, t.challengeId)]
-);
-
-export const challengeProgressRelations = relations(
-  challengeProgress,
-  ({ one }) => ({
-    challenge: one(challenges, {
-      fields: [challengeProgress.challengeId],
-      references: [challenges.id],
-    }),
-  })
-);
-
-export const userProgress = pgTable("user_progress", {
+export const learners = pgTable("vg_learners", {
   userId: text("user_id").primaryKey(),
-  userName: text("user_name").notNull().default("User"),
-  userImageSrc: text("user_image_src").notNull().default("/mascot.svg"),
-  activeCourseId: integer("active_course_id").references(() => courses.id, {
-    onDelete: "cascade",
-  }),
-  hearts: integer("hearts").notNull().default(MAX_HEARTS),
-  points: integer("points").notNull().default(0),
+  name: text("name").notNull().default("Learner"),
+  imageSrc: text("image_src").notNull().default("/mascot.svg"),
+  xp: integer("xp").notNull().default(0),
+  streak: integer("streak").notNull().default(0),
+  longestStreak: integer("longest_streak").notNull().default(0),
+  lastDay: date("last_day", { mode: "string" }),
+  createdAt: timestamp("created_at", { withTimezone: true })
+    .notNull()
+    .defaultNow(),
 });
 
-export const userProgressRelations = relations(userProgress, ({ one }) => ({
-  activeCourse: one(courses, {
-    fields: [userProgress.activeCourseId],
-    references: [courses.id],
-  }),
-}));
+export const lessonProgress = pgTable(
+  "vg_lesson_progress",
+  {
+    userId: text("user_id")
+      .notNull()
+      .references(() => learners.userId, { onDelete: "cascade" }),
+    lessonId: text("lesson_id").notNull(),
+    completions: integer("completions").notNull().default(1),
+    bestAccuracy: integer("best_accuracy").notNull().default(0),
+    legendary: boolean("legendary").notNull().default(false),
+    updatedAt: timestamp("updated_at", { withTimezone: true })
+      .notNull()
+      .defaultNow(),
+  },
+  (t) => [primaryKey({ columns: [t.userId, t.lessonId] })]
+);
 
-export const userSubscription = pgTable("user_subscription", {
-  id: serial("id").primaryKey(),
-  userId: text("user_id").notNull().unique(),
-  stripeCustomerId: text("stripe_customer_id").notNull().unique(),
-  stripeSubscriptionId: text("stripe_subscription_id").notNull().unique(),
-  stripePriceId: text("stripe_price_id").notNull(),
-  stripeCurrentPeriodEnd: timestamp("stripe_current_period_end").notNull(),
-});
+export const dailyActivity = pgTable(
+  "vg_daily_activity",
+  {
+    userId: text("user_id")
+      .notNull()
+      .references(() => learners.userId, { onDelete: "cascade" }),
+    day: date("day", { mode: "string" }).notNull(),
+    xp: integer("xp").notNull().default(0),
+    lessons: integer("lessons").notNull().default(0),
+    perfect: integer("perfect").notNull().default(0),
+    stories: integer("stories").notNull().default(0),
+  },
+  (t) => [
+    primaryKey({ columns: [t.userId, t.day] }),
+    index("vg_daily_activity_day").on(t.day),
+  ]
+);
+
+export const wordStats = pgTable(
+  "vg_word_stats",
+  {
+    userId: text("user_id")
+      .notNull()
+      .references(() => learners.userId, { onDelete: "cascade" }),
+    word: text("word").notNull(),
+    correct: integer("correct").notNull().default(0),
+    wrong: integer("wrong").notNull().default(0),
+    seenAt: timestamp("seen_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [primaryKey({ columns: [t.userId, t.word] })]
+);

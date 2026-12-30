@@ -1,11 +1,15 @@
 import type { PropsWithChildren } from "react";
-import { MobileHeader } from "@/components/mobile-header";
-import { Sidebar } from "@/components/sidebar";
-const MainLayout = ({ children }: PropsWithChildren) => (
-  <div className="vanigo-app-main">
-    <MobileHeader />
-    <Sidebar className="hidden lg:fixed lg:flex" />
-    <main className="vanigo-main-content pt-[56px] lg:pl-[260px] lg:pt-0"><div className="vanigo-main-content-inner">{children}</div></main>
-  </div>
-);
-export default MainLayout;
+
+import { Nav, UserMenu } from "@/components/nav";
+import { StatRow } from "@/components/stats";
+import { getStats } from "@/db/queries";
+
+export default async function MainLayout({ children }: PropsWithChildren) {
+  const stats = await getStats();
+  return (
+    <div className="shell">
+      <Nav />
+      <div className="main"><div className="topbar"><StatRow stats={stats} /><UserMenu /></div>{children}</div>
+    </div>
+  );
+}

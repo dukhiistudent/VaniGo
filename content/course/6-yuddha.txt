@@ -1,0 +1,159 @@
+@section yuddha | युद्धकाण्डम् | Yuddha Kāṇḍa | The Battle and the Return | B1
+# सेतुः | The Bridge | Stones that float and a squirrel who helps. Say what should be done.
+> Should: -एत् and -तव्यम्
+**-एत्** gives advice or possibility: वदेत् (he should speak), गच्छेः (you should go), वदेम (we should speak).
+**-तव्यम्** means "must be done": कार्यं कर्तव्यम्, "The work must be done."
+More plural endings: शिलाभिः (with stones), शिलासु (on the stones), सर्वैः (by everyone).
+w सेतुः | bridge | 🌉
+w शिला | stone | 🪨
+w सेना | army | 🪖
+w चिक्रोडः | squirrel | 🐿️
+w उपायः | plan | 💡
+w दिनम् | day | 🗓️
+w पञ्च | five | 5️⃣
+w अल्पम् | little | 🤏
+w प्लवते | floats | 🛟
+w स्पृशति | touches | 👆
+w कर्तव्यम् | must be done | ☑️
+w कथम् | how | ❔
+s वानराः सेतुं बध्नन्ति | The monkeys build a bridge
+s शिलाः जले प्लवन्ते | The stones float on the water | The stones float in the water
+s सेना समुद्रं तरेत् | The army should cross the ocean
+s सः सत्यं वदेत् | He should speak the truth
+s कार्यं कर्तव्यम् | The work must be done
+s त्वं गृहं गच्छेः | You should go home
+s वानराः शिलाभिः सेतुम् अरचयन् | The monkeys made a bridge with stones | The monkeys built a bridge with stones
+s चिक्रोडः अल्पं कार्यं करोति | The squirrel does a little work
+s रामः चिक्रोडं हस्तेन अस्पृशत् | Rama touched the squirrel with his hand
+s सर्वैः कार्यं कृतम् | The work was done by all
+s वयं सत्यं वदेम | We should speak the truth
+s शिलासु रामस्य नाम अस्ति | Rama's name is on the stones
+s सेतुः पञ्चसु दिनेषु समाप्तः | The bridge was finished in five days
+s सेना कथं गच्छेत् ? | How should the army go?
+d सः सत्यं [वदेत्/वदति/अवदत्] | He should speak the truth
+d सेना समुद्रं [तरेत्/तरति/अतरत्] | The army should cross the ocean
+d वानराः [शिलाभिः/शिलाः/शिलासु] सेतुम् अरचयन् | The monkeys built a bridge with stones
+d [शिलासु/शिलाभिः/शिलाः] रामस्य नाम अस्ति | Rama's name is on the stones
+d वयं सत्यं [वदेम/वदेत्/वदामः] | We should speak the truth
+c rama | किं कर्तव्यम् ? | What must be done? | अस्माभिः सेतुः कर्तव्यः | We must make a bridge | शिला महती अस्ति | सेना जलं पिबति
+c sugriva | शिलाः कुत्र प्लवन्ते ? | Where do the stones float? | शिलाः जले प्लवन्ते | The stones float on the water | चिक्रोडः लघुः अस्ति | वयं सेतुं पश्यामः
+c rama | चिक्रोड ! त्वं किं करोषि ? | Squirrel! What are you doing? | अहम् अपि साहाय्यं करोमि | I am helping too | अहं लङ्कायाः राजा | सेतुः दीर्घः अस्ति
+t The Smallest Helper
+l rama | समुद्रः महान् अस्ति । सेना कथं तरेत् ? | The ocean is vast. How should the army cross?
+l sugriva | वयं सेतुं रचयाम । | Let us build a bridge.
+l n | वानराः शिलाः आनयन्ति । शिलाः जले प्लवन्ते । | The monkeys bring stones. The stones float on the water.
+q What do the monkeys use? | Stones | Boats | Trees
+l n | एकः चिक्रोडः अपि आगच्छति । | A squirrel comes too.
+l angada | त्वं लघुः असि ! त्वं किं कुर्याः ? | You are small! What could you do?
+l squirrel | अल्पं कार्यम् अपि कार्यम् अस्ति । | Even a little work is work.
+q What does the squirrel believe? | Small work counts too | Work is boring | Only monkeys can help
+l rama | साधु ! सर्वेषां कार्यं महत् अस्ति । | Well done! Everyone's work is great.
+l n | रामः चिक्रोडं हस्तेन अस्पृशत् । | Rama stroked the squirrel with his hand.
+q What does Rama do? | He strokes the squirrel | He sends it home | He gives it gold
+
+# युद्धम् | The Battle of Lanka | A mountain of medicine and one last arrow. Set the scene in a single phrase.
+> When X had happened
+Put the noun *and* its -त word in the "in" form to set a scene: रामे आगते, "when Rama had come". सूर्ये उदिते, "when the sun had risen".
+Another past form is **-तवान्** for a man and **-तवती** for a woman: रामः गतवान् (Rama went), सीता हसितवती (Sita laughed).
+**एव** adds force: सत्यम् एव, "truth alone".
+w शस्त्रम् | weapon | 🗡️
+w शिरः | head | 🗿
+w ओषधिः | healing herb | 🌿
+w सूर्यः | sun | ☀️
+w योधः | warrior | 🛡️
+w धर्मः | dharma | ☸️
+w जयः | victory | 🏆
+w दश | ten | 🔟
+w मूर्च्छितः | unconscious | 😵
+w हतः | slain | ☠️
+w जयति | wins | 🥇
+w एव | only |
+s रावणस्य दश शिरांसि सन्ति | Ravana has ten heads
+s लक्ष्मणः मूर्च्छितः अभवत् | Lakshmana became unconscious
+s हनुमान् ओषधिम् आनेतुं गतवान् | Hanuman went to bring the herb
+s हनुमान् पर्वतम् आनीतवान् | Hanuman brought the mountain
+s सूर्ये उदिते युद्धम् आरब्धम् | When the sun had risen, the battle began
+s रामे आगते सर्वे अहसन् | When Rama had come, all laughed | When Rama came all laughed
+s रावणः रामेण हतः | Ravana was slain by Rama
+s धर्मः जयति | Dharma wins
+s सत्यम् एव जयते | Truth alone wins | Only truth wins
+s योधाः शस्त्राणि गृह्णन्ति | The warriors take up weapons | The warriors take weapons
+s तत् श्रुत्वा सीता हसितवती | Having heard that, Sita laughed | Sita heard that and laughed
+s रावणे हते युद्धं समाप्तम् | When Ravana was slain, the battle ended
+s विभीषणः रावणं त्यक्तवान् | Vibhishana left Ravana
+s यत्र धर्मः तत्र जयः | Where there is dharma, there is victory
+d [रामे/रामः/रामेण] आगते सर्वे अहसन् | When Rama had come, all laughed
+d रावणः [रामेण/रामः/रामे] हतः | Ravana was slain by Rama
+d हनुमान् पर्वतम् [आनीतवान्/आनीतवती/आनीतम्] | Hanuman brought the mountain
+d तत् श्रुत्वा सीता [हसितवती/हसितवान्/हसित्वा] | Having heard that, Sita laughed
+d [सत्यम्/सत्येन/सत्यस्य] एव जयते | Truth alone wins
+c rama | लक्ष्मणः कथम् अस्ति ? | How is Lakshmana? | लक्ष्मणः मूर्च्छितः अस्ति | Lakshmana is unconscious | लक्ष्मणः मम भ्राता अस्ति | लक्ष्मणः कुटीरम् अरचयत्
+c sita | रावणः केन हतः ? | By whom was Ravana slain? | रावणः रामेण हतः | Ravana was slain by Rama | रावणस्य दश शिरांसि | रावणः सीताम् अहरत्
+c vibhishana | कः जयति ? | Who wins? | धर्मः एव जयति | Dharma alone wins | सूर्यः उदितः | योधाः धावन्ति
+t The Mountain of Herbs
+l n | सूर्ये उदिते युद्धम् आरब्धम् । | When the sun had risen, the battle began.
+l rama | लक्ष्मण ! उत्तिष्ठ ! | Lakshmana! Get up!
+l sushena | लक्ष्मणः मूर्च्छितः अस्ति । हिमालयात् ओषधिम् आनय । | Lakshmana is unconscious. Bring the herb from the Himalaya.
+q Where is the herb? | In the Himalaya | In Lanka | In the ocean
+l hanuman | अहं शीघ्रं गमिष्यामि ! | I will go quickly!
+l n | हनुमान् ओषधिं न ज्ञातवान् । सः पर्वतम् एव आनीतवान् ! | Hanuman did not recognise the herb. He brought the whole mountain!
+q Why did he bring the mountain? | He could not tell which herb it was | He was angry | Rama asked for it
+l n | लक्ष्मणः पुनः उत्थितः । | Lakshmana got up again.
+l ravana | राम ! त्वं मां जेतुं न शक्नोषि ! | Rama! You cannot defeat me!
+l rama | यत्र धर्मः तत्र जयः । | Where there is dharma, there is victory.
+l n | रामस्य बाणेन रावणः हतः । | Ravana was slain by Rama's arrow.
+q How does the battle end? | Ravana is slain | Rama leaves | They make peace
+
+# प्रत्यागमनम् | The Festival of Lamps | Home at last. Read Sanskrit the way it is really written.
+> Sandhi: words that melt together
+In real Sanskrit, neighbouring sounds join. So far we have kept words apart. Now read them joined:
+रामः + वनात् → **रामो** वनात् · सः + अपि → **सोऽपि** · तत्र + अस्ति → **तत्रास्ति** · च + आगच्छति → **चागच्छति**
+The sign **ऽ** marks a swallowed अ.
+You can now read a real line from Vālmīki's Rāmāyaṇa: रामो विग्रहवान् धर्मः, "Rama is dharma in bodily form."
+w दीपः | lamp | 🪔
+w उत्सवः | festival | 🎉
+w प्रजाः | the people | 👨‍👩‍👧‍👦
+w अभिषेकः | coronation | 👑
+w जननी | mother (formal) | 🤱
+w जन्मभूमिः | motherland | 🗺️
+w स्वर्गः | heaven | 🌤️
+w श्लोकः | verse | 📜
+w शान्तिः | peace | 🕊️
+w राज्ञी | queen | 👸
+w सुखिनः | happy (people) | 😊
+w भवन्तु | may they be |
+s रामो वनात् आगच्छति | Rama comes from the forest
+s सोऽपि गच्छति | He also goes | He goes too
+s सीता चागच्छति | And Sita comes | Sita also comes
+s तत्रास्ति दीपः | There is a lamp there | A lamp is there
+s प्रजाः दीपान् ज्वालयन्ति | The people light lamps
+s नगरे महान् उत्सवः अस्ति | There is a great festival in the city | A great festival is in the city
+s रामस्य अभिषेकः अभवत् | Rama's coronation took place | Rama's coronation happened
+s जननी जन्मभूमिश्च स्वर्गादपि गरीयसी | Mother and motherland are greater than even heaven | Mother and motherland are greater even than heaven
+s रामस्य राज्ये सर्वे सुखिनः आसन् | In Rama's kingdom all were happy | All were happy in Rama's kingdom
+s सर्वे भवन्तु सुखिनः | May all be happy
+s नास्ति भयम् अत्र | There is no fear here
+s भरतो रामं नमति | Bharata bows to Rama
+s रामायणं महाकाव्यम् अस्ति | The Ramayana is a great poem | The Ramayana is an epic
+s वाल्मीकिः श्लोकान् अरचयत् | Valmiki composed the verses | Valmiki made the verses
+d [रामो/रामे/रामेण] वनात् आगच्छति | Rama comes from the forest
+d [सोऽपि/सापि/तदपि] गच्छति | He also goes
+d [तत्रास्ति/तत्रापि/तत्रैव] दीपः | There is a lamp there
+d सर्वे [भवन्तु/भवति/भवामि] सुखिनः | May all be happy
+d रामस्य [राज्ये/राज्यं/राज्यात्] सर्वे सुखिनः आसन् | In Rama's kingdom all were happy
+c guha | अयोध्यायां किं भवति ? | What is happening in Ayodhya? | अयोध्यायां महान् उत्सवः भवति | A great festival is happening in Ayodhya | सैनिकैः हनुमान् बद्धः | रामः वनं गमिष्यति
+c hanuman | राजा कः अभवत् ? | Who became king? | रामो राजा अभवत् | Rama became king | राजा नगरे वसति | सोऽपि गच्छति
+c guru | रामायणं केन रचितम् ? | By whom was the Ramayana composed? | रामायणं वाल्मीकिना रचितम् | The Ramayana was composed by Valmiki | रामायणं पुस्तकम् अस्ति | वाल्मीकिः आश्रमे वसति
+t The Lamps of Ayodhya
+l n | चतुर्दश वर्षाणि समाप्तानि । | The fourteen years are over.
+l n | रामः सीता लक्ष्मणः च विमानेन आगच्छन्ति । | Rama, Sita and Lakshmana come in the flying chariot.
+l bharata | राम ! एते तव पादुके । | Rama! Here are your sandals.
+l rama | भरत ! त्वं धर्मम् अरक्षः । | Bharata! You protected dharma.
+q What does Bharata return? | The sandals | The bow | The ring
+l n | प्रजाः दीपान् ज्वालयन्ति । नगरं दीपैः शोभते । | The people light lamps. The city shines with lamps.
+l n | रामो राजा अभवत् । सीता राज्ञी अभवत् । | Rama became king. Sita became queen.
+q How does the city welcome them? | With lamps | With rain | With silence
+l sita | जननी जन्मभूमिश्च स्वर्गादपि गरीयसी । | Mother and motherland are greater even than heaven.
+l valmiki | रामो विग्रहवान् धर्मः । | Rama is dharma in bodily form.
+l n | सर्वे भवन्तु सुखिनः । | May all be happy.
+q What is the final wish? | That all be happy | That Rama leave again | That the war go on

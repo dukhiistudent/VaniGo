@@ -6,85 +6,42 @@ VaniGo is a story-led Sanskrit learning experience for English speakers. Learner
 
 This repository is based on [Lingo by Sanidhya Kumar Verma](https://github.com/sanidhyy/duolingo-clone). The upstream project is distributed under the MIT License; the original copyright and license notice are retained in [LICENSE](./LICENSE).
 
-## Product direction
+## What's inside
 
-- **Story-first progression:** move through Ramayana-inspired learning arcs instead of generic language units.
-- **Sanskrit for beginners:** introduce Devanagari, vocabulary, pronouns, verbs, and simple sentences in a deliberate sequence.
-- **Contextual practice:** use character names, places, and original beginner sentences to give vocabulary a memorable context.
-- **Gamified learning:** reuse the inherited points, hearts, quests, and lesson-completion foundation while VaniGo-specific progression is developed.
+- **A full course.** Six sections, 20 units and 120 lessons follow the Ramayana from Ayodhya to Rama's return, from beginner to lower intermediate Sanskrit.
+- **Letters.** Nine lessons teach Devanagari by tracing, sound and vowel signs.
+- **Many kinds of exercise.** Picture cards, word tiles, typing, matching, fill in the blank, conversations, listening, stories, a timed matching game, legendary levels and jump-ahead tests.
+- **Animated characters.** 24 original SVG characters react to every answer.
+- **Streaks, XP, daily quests and a weekly leaderboard.** There are no hearts and nothing to buy.
 
-The first curriculum seed contains three starter units, nine lessons, and short recognition/meaning exercises. The examples are original beginner-learning sentences, not quotations from a specific edition or translation of the Ramayana. Have a qualified Sanskrit editor review the content before a public launch.
+The sentences are original learning material, apart from one short quotation from Valmiki in the last unit. Have a qualified Sanskrit teacher review the content before a public launch.
 
 ## Tech stack
 
-- Next.js App Router, React, and TypeScript
-- Clerk authentication
-- PostgreSQL on Neon
-- Drizzle ORM
-- Tailwind CSS and Radix UI
-- Existing lesson, points, hearts, quest, and leaderboard foundation
+Next.js (App Router), React, TypeScript, Clerk, Neon Postgres, Drizzle ORM and Tailwind CSS.
 
 ## Getting started
 
-### Requirements
+You need Node.js 20 or newer, pnpm, a Clerk application and a Neon database.
 
-- Node.js supported by the installed Next.js version
-- pnpm
-- A Clerk application
-- A PostgreSQL database (Neon is used by default)
-
-### 1. Install dependencies
-
-```bash
+```sh
 pnpm install
-```
-
-### 2. Configure environment variables
-
-Copy `.env.example` to `.env.local` and add your Clerk keys and PostgreSQL connection string.
-
-At minimum, configure:
-
-```env
-NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=your_clerk_publishable_key
-CLERK_SECRET_KEY=your_clerk_secret_key
-DATABASE_URL=your_postgres_connection_string
-NEXT_PUBLIC_APP_URL=http://localhost:3000
-```
-
-Stripe keys are only needed when enabling subscription checkout and webhooks. Configure admin IDs if you intend to use the admin curriculum editor.
-
-### 3. Apply the database schema
-
-```bash
-pnpm run db:push
-```
-
-### 4. Seed the VaniGo curriculum
-
-```bash
-pnpm run db:seed:vanigo
-```
-
-The seed is additive and safe to re-run. It creates missing VaniGo course records and skips records already present. It does **not** delete courses, users, subscriptions, or learning progress. Do not run an old destructive seed against a database containing real user data.
-
-### 5. Start the development server
-
-```bash
+cp .env.example .env.local   # then fill in your own keys
+pnpm db:push                 # creates the four vg_* tables
 pnpm dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+`db:push` only manages tables whose names start with `vg_`. The course needs no database seed.
 
-## Current implementation status
+## Editing the course
 
-- VaniGo branding and Sanskrit course identity
-- Starter Ramayana learning path
-- Safe, repeatable curriculum seed
-- Inherited multiple-choice lesson flow
-- Inherited points, hearts, quests, and leaderboard
+Lessons are plain text files in `content/course`. After changing one, run `pnpm course:build`, which checks the files and writes `content/course.json`. The line types are explained in [content/course/README.md](./content/course/README.md).
 
-The upstream baseline does not include a persistent daily-streak or daily-goal model. Those features must be integrated from the existing VaniGo implementation before treating them as preserved production functionality. The exercise engine also currently supports the upstream `SELECT` and `ASSIST` formats; writing, speaking, matching, and richer grammar exercises are follow-up work.
+## Audio
+
+- `public/sfx` holds the sound effects.
+- `public/voice` holds recorded Sanskrit, listed in `content/voice.json`. Lines with no recording use the device's Hindi or Sanskrit voice if it has one. Listening exercises only use recorded lines.
+- Voices and four of the sound effects were made with [ElevenLabs](https://elevenlabs.io). Its free plan requires attribution and does not allow commercial use.
 
 ## License and attribution
 

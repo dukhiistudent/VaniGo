@@ -1,0 +1,209 @@
+@section ayodhya | अयोध्याकाण्डम् | Ayodhyā Kāṇḍa | The Exile | A1
+# वरः | Kaikeyi's Wish | One promise changes everything. Talk about yourself and others.
+> I, you, he: -मि, -सि, -ति
+The verb ending tells you who is acting: गच्छा**मि** (I go), गच्छ**सि** (you go), गच्छ**ति** (he or she goes).
+"To be" works the same way: अहम् **अस्मि**, त्वम् **असि**, सः **अस्ति**.
+**इच्छामि** means "I want". What you want takes the -म् ending: जलम् इच्छामि.
+w अहम् | I | 🙋
+w त्वम् | you | 🫵
+w किम् | what | ❓
+w कुत्र | where | 📍
+w इच्छामि | I want | 🙏
+w गच्छामि | I go | 🚶
+w करोमि | I do | 🛠️
+w वरः | boon | 🎁
+w राज्यम् | kingdom | 🏰
+w दासी | maid | 🧹
+w सत्यम् | truth | ⚖️
+w अस्मि | I am |
+s अहं वनं गच्छामि | I go to the forest
+s त्वं सत्यं वदसि | You speak the truth
+s अहं वरम् इच्छामि | I want a boon
+s त्वं किम् इच्छसि ? | What do you want?
+s त्वं कुत्र गच्छसि ? | Where are you going? | Where do you go?
+s अहं जलं पिबामि | I drink water
+s त्वं किं पश्यसि ? | What do you see?
+s अहं राजा अस्मि | I am the king
+s त्वं मम पुत्रः असि | You are my son
+s अहं राज्यं न इच्छामि | I do not want the kingdom
+s कैकेयी वरम् इच्छति | Kaikeyi wants a boon
+s अहं सत्यं वदामि | I speak the truth
+s त्वं किं करोषि ? | What are you doing? | What do you do?
+s अहं तव माता अस्मि | I am your mother
+d अहं वनं [गच्छामि/गच्छसि/गच्छति] | I go to the forest
+d त्वं सत्यं [वदसि/वदामि/वदति] | You speak the truth
+d कैकेयी वरम् [इच्छति/इच्छामि/इच्छसि] | Kaikeyi wants a boon
+d अहं राजा [अस्मि/असि/अस्ति] | I am the king
+d [त्वं/अहं/सः] मम पुत्रः असि | You are my son
+c dasharatha | त्वं कुत्र गच्छसि ? | Where are you going? | अहं वनं गच्छामि | I am going to the forest | सः राजा अस्ति | त्वं जलं पिबसि
+c rama | त्वं किम् इच्छसि ? | What do you want? | अहं जलम् इच्छामि | I want water | त्वं सत्यं वदसि | सा गृहं गच्छति
+c kaikeyi | कः त्वम् ? | Who are you? | अहं रामः अस्मि | I am Rama | त्वं राजा असि | एषा दासी अस्ति
+t Two Promises
+l n | मन्थरा कैकेय्याः दासी अस्ति । | Manthara is Kaikeyi's maid.
+l manthara | भरतः तव पुत्रः अस्ति । रामः तव पुत्रः न । | Bharata is your son. Rama is not your son.
+l kaikeyi | राजन् ! अहं वरम् इच्छामि । | O King! I want a boon.
+l dasharatha | त्वं किम् इच्छसि ? | What do you want?
+q What does Kaikeyi ask for? | A boon | Water | A garland
+l kaikeyi | भरतः राजा भवतु । रामः वनं गच्छतु । | Let Bharata be king. Let Rama go to the forest.
+l dasharatha | न ! रामः मम पुत्रः अस्ति । | No! Rama is my son.
+q Who does Kaikeyi want as king? | Bharata | Rama | Lakshmana
+l rama | अहं राज्यं न इच्छामि । | I do not want the kingdom.
+l rama | अहं वनं गच्छामि । | I am going to the forest.
+q What does Rama decide? | To go to the forest | To be king | To stay at home
+
+# रथः | The Farewell | The chariot leaves Ayodhya. Say where things are and where they come from.
+> In, from and to
+Take वनम् (forest) and change the ending:
+**वने** = in the forest · **वनात्** = from the forest · **वनं** = to the forest.
+The -ए ending also covers "on" and "at": रथे (in the chariot), गृहे (at home).
+**नास्ति** is न + अस्ति run together: "there is not".
+w वर्षम् | year | 📅
+w चतुर्दश | fourteen | 🔢
+w रथः | chariot | 🛞
+w दुःखम् | sorrow | 😢
+w सुखम् | happiness | 😊
+w अद्य | today | ☀️
+w श्वः | tomorrow | 🌅
+w अत्र | here | 👇
+w तत्र | there | 👉
+w अपि | also | ➕
+w वसति | lives | 🏡
+w रोदिति | weeps | 😭
+s रामः वने वसति | Rama lives in the forest
+s राजा नगरे वसति | The king lives in the city
+s रामः नगरात् गच्छति | Rama goes from the city
+s अहम् अत्र वसामि | I live here
+s त्वं कुत्र वससि ? | Where do you live?
+s माता गृहे रोदिति | The mother weeps in the house | The mother weeps at home
+s रामः अद्य वनं गच्छति | Today Rama goes to the forest | Rama goes to the forest today
+s वने जलम् अस्ति | There is water in the forest | Water is in the forest
+s तत्र सुखं नास्ति | There is no happiness there
+s रथः नगरात् आगच्छति | The chariot comes from the city
+s सीता वृक्षात् फलम् आनयति | Sita brings a fruit from the tree
+s श्वः अहं गृहं गच्छामि | Tomorrow I go home | I go home tomorrow
+s रामः रथे अस्ति | Rama is in the chariot
+s रामः चतुर्दश वर्षाणि वने वसति | Rama lives in the forest for fourteen years
+d रामः [वने/वनं/वनात्] वसति | Rama lives in the forest
+d रथः [नगरात्/नगरे/नगरस्य] आगच्छति | The chariot comes from the city
+d माता [गृहे/गृहं/गृहात्] रोदिति | The mother weeps in the house
+d रामः [वनं/वने/वनात्] गच्छति | Rama goes to the forest
+d [अद्य/श्वः/तत्र] रथः आगच्छति | Today the chariot comes
+c guha | रामः कुत्र वसति ? | Where does Rama live? | रामः वने वसति | Rama lives in the forest | रामः बलवान् अस्ति | रामः फलं खादति
+c muni | त्वं कुतः आगच्छसि ? | Where do you come from? | अहं नगरात् आगच्छामि | I come from the city | अहं नगरं गच्छामि | सः नगरे वसति
+c lakshmana | माता किमर्थं रोदिति ? | Why is mother weeping? | रामः वनं गच्छति | Rama is going to the forest | माता फलं खादति | रथः अत्र अस्ति
+t "I Am Coming Too"
+l rama | सीते ! अहम् अद्य वनं गच्छामि । | Sita! Today I am going to the forest.
+l sita | अहम् अपि वनं गच्छामि । | I am going to the forest too.
+l rama | न । वने दुःखम् अस्ति । | No. There is hardship in the forest.
+q Why does Rama say no at first? | The forest is hard | The chariot is full | The king said so
+l sita | यत्र त्वं तत्र मम सुखम् । | Where you are, there is my happiness.
+l lakshmana | अहम् अपि आगच्छामि ! | I am coming too!
+q Who else decides to come? | Lakshmana | Bharata | Dasharatha
+l dasharatha | हे राम ! त्वं कुत्र गच्छसि ? | O Rama! Where are you going?
+l n | रथः नगरात् गच्छति । माता गृहे रोदिति । | The chariot leaves the city. Mother weeps at home.
+q Where is the mother? | At home | In the chariot | In the forest
+
+# गङ्गा | Guha's Boat | A friend at the river. Say what you use and who you go with.
+> With and by: -एन and -या
+**-एन** (masculine and neuter) and **-या** (feminine) mean "by" or "with": रथेन (by chariot), नौकया (by boat).
+Add **सह** for company: सीतया सह, "together with Sita". Use **विना** for "without": रामेण विना.
+In रामेण the न turns into ण because of the र before it.
+w नौका | boat | 🛶
+w गङ्गा | Ganga | 🌊
+w मित्रम् | friend | 🤝
+w हस्तः | hand | ✋
+w रात्रिः | night | 🌙
+w सह | with | 👫
+w विना | without | 🚫
+w तरति | crosses | 🚣
+w नमति | bows | 🙇
+w ददाति | gives | 🤲
+w शीघ्रम् | quickly | ⚡
+w शनैः | slowly | 🐢
+s रामः सीतया सह गच्छति | Rama goes with Sita
+s सः नौकया गङ्गां तरति | He crosses the Ganga by boat
+s गुहः रामस्य मित्रम् अस्ति | Guha is Rama's friend
+s अहं मित्रेण सह खादामि | I eat with a friend
+s लक्ष्मणः रामेण सह वने वसति | Lakshmana lives in the forest with Rama | Lakshmana lives with Rama in the forest
+s गुहः हस्तेन फलं ददाति | Guha gives a fruit with his hand
+s नौका शनैः गच्छति | The boat goes slowly
+s रथः शीघ्रं गच्छति | The chariot goes quickly
+s रामः रथेन गच्छति | Rama goes by chariot
+s अहं रामेण विना न गच्छामि | I do not go without Rama
+s सीता गङ्गां नमति | Sita bows to the Ganga
+s रामः बाणेन वनं रक्षति | Rama protects the forest with an arrow
+s लक्ष्मणः रात्रौ वनं पश्यति | Lakshmana watches the forest at night | At night Lakshmana watches the forest
+s गुहः रामं नमति | Guha bows to Rama
+d रामः [सीतया/सीता/सीतां] सह गच्छति | Rama goes with Sita
+d सः [नौकया/नौका/नौकां] गङ्गां तरति | He crosses the Ganga by boat
+d अहं [रामेण/रामः/रामस्य] विना न गच्छामि | I do not go without Rama
+d रामः [रथेन/रथे/रथात्] गच्छति | Rama goes by chariot
+d नौका [शनैः/शीघ्रं/अद्य] गच्छति | The boat goes slowly
+c guha | त्वं केन सह गच्छसि ? | Who are you going with? | अहं सीतया सह गच्छामि | I am going with Sita | अहं फलं खादामि | सीता मम पत्नी अस्ति
+c sita | त्वं कथं गङ्गां तरसि ? | How do you cross the Ganga? | अहं नौकया गङ्गां तरामि | I cross the Ganga by boat | अहं गङ्गां पश्यामि | गङ्गा नदी अस्ति
+c bharata | गुहः कः ? | Who is Guha? | गुहः रामस्य मित्रम् अस्ति | Guha is Rama's friend | गुहः शनैः गच्छति | गुहः जलं पिबति
+t The Boatman
+l guha | स्वागतं राम ! अहं तव मित्रम् अस्मि । | Welcome, Rama! I am your friend.
+l rama | गुह ! अहं गङ्गां तरितुम् इच्छामि । | Guha! I want to cross the Ganga.
+l guha | मम नौका अत्र अस्ति । | My boat is here.
+q What does Rama want to do? | Cross the river | Buy a boat | Go home
+l sita | नौका शीघ्रं गच्छति वा ? | Does the boat go quickly?
+l guha | न । नौका शनैः गच्छति । | No. The boat goes slowly.
+q How does the boat move? | Slowly | Quickly | It does not move
+l n | रामः सीतया लक्ष्मणेन च सह गङ्गां तरति । | Rama crosses the Ganga with Sita and Lakshmana.
+l n | सीता हस्तेन जलं स्पृशति । सा गङ्गां नमति । | Sita touches the water with her hand. She bows to the Ganga.
+l guha | पुनः आगच्छ मित्र ! | Come again, friend!
+q What does Sita touch? | The water | The boat | A fruit
+
+# पादुके | Bharata and the Sandals | A brother refuses a throne. Give commands and give things to people.
+> Come! Give! Listen!
+To give a command, use the short form: **गच्छ** (go!), **वद** (speak!), **देहि** (give!), **शृणु** (listen!).
+For "don't", use **मा**: मा गच्छ, "do not go".
+The person who receives something takes **-आय**: रामाय (to Rama). **मह्यम्** is "to me", **तुभ्यम्** is "to you".
+पादुके is a *pair* of sandals. Sanskrit has a special form for exactly two.
+w पादुका | sandal | 👡
+w सिंहासनम् | throne | 🪑
+w आज्ञा | command | 📜
+w भक्तिः | devotion | 🙏
+w आगच्छ | come! | 👋
+w गच्छ | go! | 🏃
+w देहि | give! | 🤲
+w तिष्ठ | stay! | 🛑
+w शृणु | listen! | 👂
+w मा | do not | ⛔
+w मह्यम् | to me |
+w तुभ्यम् | to you |
+s अत्र आगच्छ | Come here
+s गृहं गच्छ | Go home
+s मह्यं पादुके देहि | Give me the sandals
+s भरतः रामाय फलं ददाति | Bharata gives a fruit to Rama | Bharata gives Rama a fruit
+s रामः भरताय पादुके ददाति | Rama gives the sandals to Bharata | Rama gives Bharata the sandals
+s मम आज्ञां शृणु | Listen to my command
+s मा गच्छ | Do not go
+s अत्र तिष्ठ | Stay here | Stand here
+s मह्यं जलं देहि | Give me water
+s अहं तुभ्यं राज्यं ददामि | I give you the kingdom | I give the kingdom to you
+s भरतः राज्यं न इच्छति | Bharata does not want the kingdom
+s भरतः भक्त्या रामं नमति | Bharata bows to Rama with devotion
+s गुरवे नमः | Salutations to the teacher
+s सत्यं वद | Speak the truth
+d रामः [भरताय/भरतः/भरतस्य] पादुके ददाति | Rama gives the sandals to Bharata
+d अत्र [आगच्छ/आगच्छामि/आगच्छति] | Come here
+d [मह्यं/अहं/मम] जलं देहि | Give me water
+d [मा/च/सह] गच्छ | Do not go
+d सत्यं [वद/वदामि/वदति] | Speak the truth
+c bharata | राम ! गृहम् आगच्छ । | Rama! Come home. | न । अहं वने तिष्ठामि | No. I am staying in the forest | त्वं फलं खादसि | गृहं महत् अस्ति
+c bharata | मह्यं पादुके देहि । | Give me the sandals. | अहं तुभ्यं पादुके ददामि | I give you the sandals | अहं गङ्गां तरामि | त्वं सत्यं वदसि
+c rama | भरत ! त्वं किम् इच्छसि ? | Bharata! What do you want? | अहं राज्यं न इच्छामि | I do not want the kingdom | सः रथेन गच्छति | एषा मम नौका
+t Two Brothers
+l bharata | राम ! गृहम् आगच्छ । त्वं राजा असि । | Rama! Come home. You are the king.
+l rama | न भरत । पितुः आज्ञां शृणु । | No, Bharata. Listen to father's command.
+l bharata | अहं राज्यं न इच्छामि । | I do not want the kingdom.
+q What does Bharata want? | Rama to come home | To be king | A new chariot
+l rama | अहं चतुर्दश वर्षाणि वने वसामि । | I live in the forest for fourteen years.
+l bharata | तर्हि मह्यं तव पादुके देहि । | Then give me your sandals.
+l n | रामः भरताय पादुके ददाति । | Rama gives the sandals to Bharata.
+q What does Rama give Bharata? | His sandals | His bow | His chariot
+l n | भरतः पादुके सिंहासने स्थापयति । | Bharata places the sandals on the throne.
+l bharata | रामः राजा अस्ति । अहं तस्य दासः अस्मि । | Rama is the king. I am his servant.
+q Where do the sandals go? | On the throne | In the river | In the forest

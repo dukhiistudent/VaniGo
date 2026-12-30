@@ -1,0 +1,104 @@
+@section kishkindha | किष्किन्धाकाण्डम् | Kiṣkindhā Kāṇḍa | The Allies | A2
+# हनुमान् | Meeting Hanuman | A clever stranger becomes a lifelong friend. Talk about the future.
+> The future: look for -ष्य-
+Future verbs have **-ष्य-** (or -स्य-) before the ending: करोति → करि**ष्य**ति (will do), गच्छति → गमि**ष्य**ति (will go).
+The endings are the ones you know: गमिष्या**मि** (I will go), गमिष्य**सि** (you will go), गमिष्य**न्ति** (they will go).
+**भविष्यति** is "will be".
+w वानरः | monkey | 🐒
+w सेवकः | servant | 🙇
+w वीरः | hero | 🦸
+w चतुरः | clever | 🧠
+w स्कन्धः | shoulder | 💪
+w साहाय्यम् | help | 🆘
+w युद्धम् | battle | ⚔️
+w पुनः | again | 🔁
+w वहति | carries | 🎒
+w गमिष्यति | will go | 🚶
+w करिष्यति | will do | 🛠️
+w भविष्यति | will be |
+s हनुमान् चतुरः वानरः अस्ति | Hanuman is a clever monkey
+s अहं लङ्कां गमिष्यामि | I will go to Lanka
+s सुग्रीवः साहाय्यं करिष्यति | Sugriva will help | Sugriva will do help
+s श्वः युद्धं भविष्यति | Tomorrow there will be a battle | There will be a battle tomorrow
+s रामः पुनः राजा भविष्यति | Rama will be king again
+s हनुमान् रामस्य सेवकः अस्ति | Hanuman is Rama's servant
+s त्वं किं करिष्यसि ? | What will you do?
+s वयं सीतां द्रक्ष्यामः | We will see Sita
+s हनुमान् रामं स्कन्धे वहति | Hanuman carries Rama on his shoulder
+s अहं सत्यं वदिष्यामि | I will speak the truth
+s सः फलं खादिष्यति | He will eat a fruit
+s लक्ष्मणः वीरः अस्ति | Lakshmana is a hero
+s ते श्वः आगमिष्यन्ति | They will come tomorrow | Tomorrow they will come
+s वानराः दूरं गमिष्यन्ति | The monkeys will go far
+d अहं लङ्कां [गमिष्यामि/गच्छामि/अगच्छम्] | I will go to Lanka
+d श्वः युद्धं [भविष्यति/आसीत्/अस्ति] | Tomorrow there will be a battle
+d त्वं किं [करिष्यसि/करिष्यति/करोषि] | What will you do?
+d वानराः दूरं [गमिष्यन्ति/गमिष्यति/अगच्छन्] | The monkeys will go far
+d [श्वः/ह्यः/तदा] ते आगमिष्यन्ति | They will come tomorrow
+c sugriva | त्वं श्वः किं करिष्यसि ? | What will you do tomorrow? | अहं श्वः पठिष्यामि | I will read tomorrow | अहं ह्यः अपठम् | सः राजा आसीत्
+c rama | कः साहाय्यं करिष्यति ? | Who will help? | सुग्रीवः साहाय्यं करिष्यति | Sugriva will help | सुग्रीवः पर्वते वसति | रावणः लङ्काम् अगच्छत्
+c hanuman | युद्धं कदा भविष्यति ? | When will the battle be? | युद्धं श्वः भविष्यति | The battle will be tomorrow | युद्धं ह्यः आसीत् | वीरः युद्धम् इच्छति
+t The Stranger on the Mountain
+l hanuman | युवां कौ स्थः ? | Who are you two?
+l rama | अहं रामः अस्मि । एषः मम भ्राता लक्ष्मणः । | I am Rama. This is my brother Lakshmana.
+l hanuman | अहं हनुमान् । अहं सुग्रीवस्य सेवकः अस्मि । | I am Hanuman. I am Sugriva's servant.
+q Who does Hanuman serve? | Sugriva | Ravana | Bharata
+l rama | रावणः मम पत्नीम् अहरत् । | Ravana took my wife away.
+l hanuman | सुग्रीवः साहाय्यं करिष्यति । | Sugriva will help.
+l lakshmana | सः कुत्र वसति ? | Where does he live?
+l hanuman | सः पर्वते वसति । अहं युवां नेष्यामि । | He lives on the mountain. I will take you both.
+q Where does Sugriva live? | On the mountain | In Lanka | In Ayodhya
+l n | हनुमान् रामं लक्ष्मणं च स्कन्धे अवहत् । | Hanuman carried Rama and Lakshmana on his shoulders.
+q How do the brothers travel? | On Hanuman's shoulders | By chariot | By boat
+
+# सुग्रीवः | Sugriva and Vali | Two brothers who look the same. Talk about pairs and compare.
+> Exactly two: the dual
+Sanskrit has its own form for *two*. Nouns end in **-औ**: वानरौ (two monkeys). Verbs end in **-तः**: धावतः (the two run).
+**आवाम्** is "we two", **युवाम्** is "you two", **तौ** is "those two".
+To compare, add **-तर** and put the other thing in the "from" form: वाली सुग्रीवात् बलवत्तरः, "Vali is stronger **than** Sugriva".
+w द्वौ | two | 2️⃣
+w उभौ | both | 👯
+w शत्रुः | enemy | 😠
+w बलम् | strength | 💪
+w बलवत्तरः | stronger | 🏋️
+w ज्येष्ठः | elder | 👴
+w कनिष्ठः | younger | 👶
+w समानः | alike | 🟰
+w भीतः | frightened | 😨
+w गुहा | cave | 🕳️
+w प्रतिज्ञा | promise | 🤞
+w अधुना | now | ⏰
+s द्वौ भ्रातरौ युद्धं कुरुतः | The two brothers fight | Two brothers do battle
+s वाली सुग्रीवात् बलवत्तरः अस्ति | Vali is stronger than Sugriva
+s वाली ज्येष्ठः भ्राता अस्ति | Vali is the elder brother
+s सुग्रीवः कनिष्ठः भ्राता अस्ति | Sugriva is the younger brother
+s उभौ समानौ स्तः | Both are alike
+s सुग्रीवः भीतः आसीत् | Sugriva was frightened
+s वाली गुहां प्राविशत् | Vali entered the cave
+s शत्रुः गुहायाम् अस्ति | The enemy is in the cave
+s तौ गृहं गच्छतः | The two of them go home | Those two go home
+s आवां मित्रे स्वः | We two are friends
+s द्वौ वानरौ धावतः | Two monkeys run
+s रामः प्रतिज्ञां करोति | Rama makes a promise
+s भयं मा कुरु | Do not be afraid | Do not fear
+s अधुना त्वं राजा असि | Now you are the king | You are the king now
+d द्वौ भ्रातरौ युद्धं [कुरुतः/करोति/कुर्वन्ति] | The two brothers fight
+d वाली सुग्रीवात् [बलवत्तरः/भीतः/बलम्] अस्ति | Vali is stronger than Sugriva
+d वाली [सुग्रीवात्/सुग्रीवः/सुग्रीवे] बलवत्तरः अस्ति | Vali is stronger than Sugriva
+d आवां मित्रे [स्वः/स्तः/अस्मि] | We two are friends
+d द्वौ [वानरौ/वानरः/वानराः] धावतः | Two monkeys run
+c rama | कः बलवत्तरः अस्ति ? | Who is stronger? | वाली सुग्रीवात् बलवत्तरः अस्ति | Vali is stronger than Sugriva | वाली गुहायाम् अस्ति | तौ भ्रातरौ स्तः
+c hanuman | युवां कौ स्थः ? | Who are you two? | आवां भ्रातरौ स्वः | We two are brothers | ते वानराः सन्ति | त्वं भीतः असि
+c rama | त्वं किमर्थं भीतः असि ? | Why are you frightened? | मम शत्रुः गुहायाम् अस्ति | My enemy is in the cave | मम मित्रम् आगच्छति | अहं फलम् इच्छामि
+t The Garland in Battle
+l sugriva | राम ! वाली मम ज्येष्ठः भ्राता अस्ति । | Rama! Vali is my elder brother.
+l sugriva | अधुना सः मम शत्रुः अस्ति । | Now he is my enemy.
+l rama | अहं प्रतिज्ञां करोमि । त्वं राजा भविष्यसि । | I make a promise. You will be king.
+q What does Rama promise? | Sugriva will be king | Vali will win | The cave will open
+l n | द्वौ भ्रातरौ युद्धम् अकुरुताम् । | The two brothers fought.
+l rama | उभौ समानौ स्तः ! सुग्रीवः कः ? | Both look alike! Which one is Sugriva?
+q Why does Rama hesitate? | The brothers look the same | He has no arrows | It is night
+l n | लक्ष्मणः सुग्रीवाय मालाम् अददात् । | Lakshmana gave Sugriva a garland.
+l rama | अधुना अहं जानामि ! | Now I know!
+l n | रामः बाणम् अक्षिपत् । सुग्रीवः राजा अभवत् । | Rama shot an arrow. Sugriva became king.
+q How does Rama tell them apart? | By the garland | By their voices | By their size

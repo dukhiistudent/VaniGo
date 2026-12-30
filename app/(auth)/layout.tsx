@@ -1,17 +1,7 @@
 import type { PropsWithChildren } from "react";
 
-import { Header } from "./header";
+import { Character } from "@/components/characters/character";
 
-const AuthLayout = ({ children }: PropsWithChildren) => {
-  return (
-    <div className="flex min-h-screen flex-col">
-      <Header />
-
-      <main className="flex flex-1 flex-col items-center justify-center">
-        {children}
-      </main>
-    </div>
-  );
-};
-
-export default AuthLayout;
+export default function AuthLayout({ children }: PropsWithChildren) {
+  return <main className="auth"><Character id="hanuman" mood="talk" />{children}</main>;
+}

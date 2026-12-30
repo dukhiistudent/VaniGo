@@ -1,0 +1,157 @@
+@section sundara | सुन्दरकाण्डम् | Sundara Kāṇḍa | The Search | B1
+# समुद्रः | The Great Leap | Hanuman remembers who he is. Link ideas with who, when and where.
+> Pairs that work together
+Sanskrit links ideas with matching pairs, one in each half:
+**यः ... सः** (the one who ... he) · **यदा ... तदा** (when ... then) · **यत्र ... तत्र** (where ... there) · **यथा ... तथा** (as ... so).
+यः पठति सः जानाति: "The one who reads, he knows."
+w समुद्रः | ocean | 🌊
+w आकाशः | sky | ☁️
+w योजनम् | yojana (a long distance) | 📏
+w शतम् | hundred | 💯
+w शक्तिः | power | ⚡
+w मुखम् | mouth | 👄
+w महान् | great | 🏔️
+w लघुः | small | 🐜
+w स्मरति | remembers | 💭
+w जानाति | knows | 💡
+w यः | the one who |
+w यथा | as |
+s समुद्रः महान् अस्ति | The ocean is great
+s यः पठति सः जानाति | The one who reads knows | He who reads knows
+s यः वीरः सः न रोदिति | The one who is a hero does not weep | He who is a hero does not weep
+s हनुमान् आकाशे गच्छति | Hanuman goes in the sky | Hanuman goes through the sky
+s हनुमान् शक्तिं न अस्मरत् | Hanuman did not remember his power
+s यथा पिता तथा पुत्रः | As the father so the son | Like father like son
+s हनुमान् पर्वतम् आरोहत् | Hanuman climbed the mountain
+s सः महान् भूत्वा उत्पतति | Having become great, he leaps up | He becomes great and leaps up
+s सः लघुः भूत्वा लङ्कां प्राविशत् | Having become small, he entered Lanka | He became small and entered Lanka
+s यदा सः आगच्छति तदा अहं गच्छामि | When he comes, I go | When he comes then I go
+s यत् त्वं वदसि तत् सत्यम् अस्ति | What you say is true | What you say is the truth
+s यत्र जलं तत्र वृक्षाः सन्ति | Where there is water, there are trees
+s तस्याः मुखं महत् आसीत् | Her mouth was big
+s हनुमान् शतं योजनानि अगच्छत् | Hanuman went a hundred yojanas
+d यः पठति [सः/सा/तत्] जानाति | The one who reads knows
+d [यदा/यत्र/यथा] सः आगच्छति तदा अहं गच्छामि | When he comes, I go
+d यथा पिता [तथा/तदा/तत्र] पुत्रः | As the father so the son
+d सः महान् [भूत्वा/भवति/भवितुम्] उत्पतति | Having become great, he leaps up
+d समुद्रः [महान्/महत्/महती] अस्ति | The ocean is great
+c angada | कः समुद्रं तरिष्यति ? | Who will cross the ocean? | हनुमान् समुद्रं तरिष्यति | Hanuman will cross the ocean | समुद्रः महान् अस्ति | वानराः फलं खादन्ति
+c hanuman | यः चतुरः सः कः ? | Who is the clever one? | यः चतुरः सः हनुमान् | The clever one is Hanuman | यत्र जलं तत्र वृक्षाः | अहं समुद्रं पश्यामि
+c jambavan | त्वं किं स्मरसि ? | What do you remember? | अहं मम शक्तिं स्मरामि | I remember my power | सः गुहां प्राविशत् | त्वं लघुः असि
+t Son of the Wind
+l n | वानराः समुद्रस्य तीरे आसन् । | The monkeys were on the shore of the ocean.
+l angada | समुद्रः महान् अस्ति । कः गमिष्यति ? | The ocean is vast. Who will go?
+l jambavan | हनुमन् ! शक्तिं स्मर ! त्वं वायोः पुत्रः असि । | Hanuman! Remember your power! You are the son of the wind.
+q Whose son is Hanuman? | The wind's | The sea's | The king's
+l hanuman | अहं स्मरामि ! अहं सीतां द्रक्ष्यामि ! | I remember! I will see Sita!
+l n | हनुमान् महान् भूत्वा आकाशम् उदपतत् । | Hanuman became huge and leapt into the sky.
+l surasa | यः अत्र आगच्छति सः मम मुखं प्रविशति । | Whoever comes here enters my mouth.
+q What does Surasa say? | He must enter her mouth | He must go home | He must sing
+l n | हनुमान् लघुः भूत्वा मुखं प्राविशत् । शीघ्रं बहिः आगच्छत् । | Hanuman became tiny and entered her mouth. He quickly came out.
+l surasa | त्वं चतुरः असि ! गच्छ । | You are clever! Go.
+q How does Hanuman get past her? | He becomes tiny | He fights | He hides
+
+# वाटिका | The Ashoka Grove | A ring, a message and hope. Report what people say.
+> Quoting with इति
+**इति** closes a quotation, like a spoken closing quote mark: अहं दूतः अस्मि **इति** सः अवदत्, "I am a messenger," he said.
+It also reports thoughts and facts: रामः आगमिष्यति इति जानामि, "I know that Rama will come."
+**यदि ... तर्हि** is "if ... then".
+To say you *have* something: मम आशा अस्ति, literally "there is hope of mine".
+w वाटिका | garden | 🏡
+w अङ्गुलीयकम् | ring | 💍
+w सन्देशः | message | ✉️
+w दूतः | messenger | 🕊️
+w विश्वासः | trust | 🤝
+w शोकः | grief | 💔
+w आशा | hope | 🌟
+w शाखा | branch | 🌿
+w यदि | if | 🔀
+w सर्वदा | always | ♾️
+w कथयति | tells | 🗨️
+w उपविशति | sits | 🪑
+s सीता वाटिकायाम् उपविशति | Sita sits in the garden
+s हनुमान् शाखायां तिष्ठति | Hanuman stands on the branch
+s अहं दूतः अस्मि इति सः अवदत् | He said I am a messenger | I am a messenger he said
+s एतत् रामस्य अङ्गुलीयकम् अस्ति | This is Rama's ring
+s सीतायाः शोकः महान् आसीत् | Sita's grief was great
+s रामः आगमिष्यति इति अहं जानामि | I know that Rama will come
+s यदि रामः आगच्छति तर्हि सीता हसति | If Rama comes, Sita laughs | If Rama comes then Sita laughs
+s हनुमान् सन्देशं कथयति | Hanuman tells the message
+s मम त्वयि विश्वासः अस्ति | I have trust in you | I trust you
+s अङ्गुलीयकं दृष्ट्वा सीता अहसत् | Having seen the ring, Sita laughed | Sita saw the ring and laughed
+s रावणः किम् इच्छति इति अहं जानामि | I know what Ravana wants
+s यदि त्वं पठसि तर्हि त्वं जानासि | If you read, you know | If you read then you know
+s सीता सर्वदा रामं स्मरति | Sita always remembers Rama
+s सीतायाः आशा अस्ति | Sita has hope
+d अहं दूतः अस्मि [इति/अपि/यदि] सः अवदत् | He said I am a messenger
+d [यदि/यत्र/यथा] त्वं पठसि तर्हि त्वं जानासि | If you read, you know
+d मम त्वयि विश्वासः [अस्ति/अस्मि/असि] | I have trust in you
+d हनुमान् [शाखायां/शाखा/शाखां] तिष्ठति | Hanuman stands on the branch
+d सीता [वाटिकायाम्/वाटिका/वाटिकया] उपविशति | Sita sits in the garden
+c sita | कः त्वम् ? | Who are you? | अहं रामस्य दूतः अस्मि | I am Rama's messenger | अहं सर्वदा खादामि | एषा वाटिका अस्ति
+c sita | रामः कदा आगमिष्यति ? | When will Rama come? | रामः शीघ्रम् आगमिष्यति | Rama will come soon | रामः वने आसीत् | रामः धनुः उत्थापयति
+c sita | तव हस्ते किम् अस्ति ? | What is in your hand? | मम हस्ते अङ्गुलीयकम् अस्ति | There is a ring in my hand | मम आशा अस्ति | सः शाखायाम् अस्ति
+t The Ring
+l n | सीता वृक्षस्य अधः उपविशति । सा रोदिति । | Sita sits under a tree. She weeps.
+l ravana | सीते ! त्वं मम पत्नी भव ! | Sita! Be my wife!
+l sita | न ! रामः त्वां जेष्यति । | No! Rama will defeat you.
+q What does Sita tell Ravana? | Rama will defeat him | She will marry him | She is hungry
+l hanuman | मातः ! अहं रामस्य दूतः अस्मि । | Mother! I am Rama's messenger.
+l sita | त्वं राक्षसः असि वा ? मम विश्वासः नास्ति । | Are you a demon? I do not trust you.
+l hanuman | पश्य । एतत् रामस्य अङ्गुलीयकम् अस्ति । | Look. This is Rama's ring.
+q What proves Hanuman's story? | Rama's ring | A letter | A song
+l hanuman | रामः शीघ्रम् आगमिष्यति इति सन्देशः अस्ति । | The message is that Rama will come soon.
+l sita | अधुना मम आशा अस्ति । | Now I have hope.
+q How does Sita feel at the end? | Hopeful | Angry | Tired
+
+# लङ्का | Lanka in Flames | One tail, one spark. Say what is done, and by whom.
+> The passive: done by someone
+In the passive, the doer takes the "by" ending and the verb gets **-यते**: रामः फलं खादति → रामेण फलं खाद्यते, "The fruit is eaten by Rama."
+For something finished, use the **-त / -न** form, which matches its noun: भवनं दग्धम्, लङ्का दग्धा.
+**मया** is "by me" and **त्वया** is "by you".
+w अग्निः | fire | 🔥
+w पुच्छम् | tail | 🐒
+w भवनम् | mansion | 🏯
+w धूमः | smoke | 💨
+w सैनिकः | soldier | 💂
+w क्रोधः | anger | 😡
+w पुस्तकम् | book | 📕
+w दीर्घम् | long | 📏
+w दहति | burns | 🔥
+w दृश्यते | is seen | 👁️
+w श्रूयते | is heard | 👂
+w दग्धा | burnt | ♨️
+s अग्निः भवनं दहति | The fire burns the mansion
+s भवनम् अग्निना दह्यते | The mansion is burnt by the fire | The mansion is burned by the fire
+s लङ्का दग्धा | Lanka is burnt | Lanka was burnt
+s रामेण फलं खाद्यते | The fruit is eaten by Rama
+s आकाशे धूमः दृश्यते | Smoke is seen in the sky
+s मया पुस्तकं पठ्यते | The book is read by me
+s शब्दः श्रूयते | A sound is heard
+s रावणस्य क्रोधः महान् आसीत् | Ravana's anger was great
+s हनुमतः पुच्छं दीर्घम् अस्ति | Hanuman's tail is long
+s हनुमता सीता दृष्टा | Sita was seen by Hanuman
+s त्वया किं क्रियते ? | What is done by you? | What is being done by you?
+s सैनिकैः हनुमान् बद्धः | Hanuman was tied by the soldiers | Hanuman was bound by the soldiers
+s हनुमान् भवनात् भवनं गच्छति | Hanuman goes from mansion to mansion
+s लङ्का हनुमता दग्धा | Lanka was burnt by Hanuman | Lanka was burned by Hanuman
+d भवनम् अग्निना [दह्यते/दहति/दहन्ति] | The mansion is burnt by the fire
+d सीता [हनुमता/हनुमान्/हनुमन्तम्] दृष्टा | Sita was seen by Hanuman
+d रामेण फलं [खाद्यते/खादति/खादामि] | The fruit is eaten by Rama
+d लङ्का [दग्धा/दग्धः/दग्धम्] | Lanka is burnt
+d [मया/अहं/मम] पुस्तकं पठ्यते | The book is read by me
+c rama | लङ्का केन दग्धा ? | By whom was Lanka burnt? | लङ्का हनुमता दग्धा | Lanka was burnt by Hanuman | लङ्का दूरम् अस्ति | अग्निः मम मित्रम्
+c sita | आकाशे किं दृश्यते ? | What is seen in the sky? | आकाशे धूमः दृश्यते | Smoke is seen in the sky | पुच्छं दीर्घम् अस्ति | सैनिकाः धावन्ति
+c guru | त्वया किं क्रियते ? | What is being done by you? | मया पुस्तकं पठ्यते | A book is being read by me | मम पुस्तकं दीर्घम् | त्वं पुस्तकं पठसि
+t The Burning Tail
+l n | सैनिकैः हनुमान् बद्धः । | Hanuman was tied up by the soldiers.
+l ravana | कः त्वम् ? | Who are you?
+l hanuman | अहं रामस्य दूतः अस्मि । सीतां मुञ्च ! | I am Rama's messenger. Release Sita!
+q What does Hanuman demand? | Sita's release | Gold | Food
+l ravana | तस्य पुच्छं दहत ! | Burn his tail!
+l n | सैनिकाः पुच्छे अग्निं स्थापयन्ति । | The soldiers put fire on his tail.
+l hanuman | धन्यवादः ! अग्निः मम मित्रम् अस्ति । | Thank you! Fire is my friend.
+q How does Hanuman react to the fire? | He thanks them | He cries | He falls asleep
+l n | हनुमान् भवनात् भवनं गच्छति । लङ्का दह्यते । | Hanuman goes from mansion to mansion. Lanka burns.
+l n | हनुमान् रामम् अवदत् । दृष्टा सीता इति । | Hanuman told Rama: "Sita has been seen!"
+q What news does he bring Rama? | Sita has been found | Ravana is dead | The sea is dry

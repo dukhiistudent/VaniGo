@@ -1,0 +1,210 @@
+@section aranya | अरण्यकाण्डम् | Araṇya Kāṇḍa | The Forest | A2
+# पञ्चवटी | Home in Panchavati | Birds, deer and flowers. Talk about more than one.
+> Many things, many people
+Plural nouns: वृक्षः → **वृक्षाः**, फलम् → **फलानि**, मुनिः → **मुनयः**.
+Plural verbs: "they" ends in **-न्ति** (गायन्ति), "we" in **-मः** (वसामः), "you all" in **-थ** (गच्छथ).
+**सन्ति** is "are" or "there are": वने वृक्षाः सन्ति.
+When plural masculine nouns receive the action they end in **-न्**: मृगान् पश्यन्ति.
+w पुष्पम् | flower | 🌸
+w मृगः | deer | 🦌
+w खगः | bird | 🐦
+w पर्वतः | mountain | ⛰️
+w मुनिः | sage | 🧘
+w आश्रमः | hermitage | 🛖
+w मधुरम् | sweet | 🍯
+w नीलम् | blue | 🔵
+w सर्वे | all | 👥
+w बहवः | many | 🔢
+w धावति | runs | 🏃
+w गायति | sings | 🎵
+s खगाः गायन्ति | The birds sing
+s मृगाः वने धावन्ति | The deer run in the forest
+s मुनयः आश्रमे वसन्ति | The sages live in the hermitage
+s वने बहवः वृक्षाः सन्ति | There are many trees in the forest | Many trees are in the forest
+s पुष्पाणि सुन्दराणि सन्ति | The flowers are beautiful
+s सर्वे मुनयः रामं नमन्ति | All the sages bow to Rama
+s वयं वने वसामः | We live in the forest
+s फलानि मधुराणि सन्ति | The fruits are sweet
+s सीता पुष्पाणि पश्यति | Sita sees the flowers
+s बालकाः जलं पिबन्ति | The boys drink water
+s पर्वतः नीलः अस्ति | The mountain is blue
+s यूयं कुत्र गच्छथ ? | Where are you all going? | Where do you all go?
+s ते मृगान् पश्यन्ति | They see the deer
+s वयं मुनीन् नमामः | We bow to the sages
+d खगाः [गायन्ति/गायति/गायामि] | The birds sing
+d वयं वने [वसामः/वसन्ति/वसति] | We live in the forest
+d [फलानि/फलम्/वृक्षः] मधुराणि सन्ति | The fruits are sweet
+d वने बहवः [वृक्षाः/वृक्षः/वृक्षं] सन्ति | There are many trees in the forest
+d ते [मृगान्/मृगाः/मृगः] पश्यन्ति | They see the deer
+c sita | वने के वसन्ति ? | Who lives in the forest? | वने मुनयः वसन्ति | Sages live in the forest | फलं मधुरम् अस्ति | अहं गृहं गच्छामि
+c muni | यूयं किं कुरुथ ? | What are you all doing? | वयं पुष्पाणि पश्यामः | We are looking at the flowers | सः बाणं क्षिपति | ते राजानः सन्ति
+c lakshmana | फलानि मधुराणि सन्ति वा ? | Are the fruits sweet? | आम् । फलानि मधुराणि सन्ति | Yes. The fruits are sweet | मृगाः धावन्ति | पर्वतः नीलः अस्ति
+t A House by the River
+l rama | लक्ष्मण ! पश्य । अत्र नदी अस्ति । | Lakshmana! Look. There is a river here.
+l lakshmana | अत्र बहवः वृक्षाः सन्ति । फलानि मधुराणि सन्ति । | There are many trees here. The fruits are sweet.
+l sita | खगाः गायन्ति । मृगाः धावन्ति । | The birds are singing. The deer are running.
+l rama | वयम् अत्र वसामः । | We live here.
+q Why do they like this place? | It has a river, trees and fruit | It is near the city | It has a palace
+l n | लक्ष्मणः कुटीरं रचयति । | Lakshmana builds a hut.
+q Who builds the hut? | Lakshmana | Rama | The sages
+l n | मुनयः आगच्छन्ति । ते रामं नमन्ति । | Sages come. They bow to Rama.
+l muni | राम ! वने राक्षसाः सन्ति । अस्मान् रक्ष । | Rama! There are demons in the forest. Protect us.
+l rama | अहं सर्वान् रक्षामि । | I protect everyone.
+q What do the sages ask for? | Protection | Fruit | A new house
+
+# सुवर्णमृगः | The Golden Deer | A deer too beautiful to be real. Say what you want to do and can do.
+> To do something: -तुम्
+**-तुम्** means "to ...": द्रष्टुम् (to see), गन्तुम् (to go), पातुम् (to drink).
+Pair it with **इच्छामि** (I want) or **शक्नोमि** (I can): गन्तुम् इच्छामि, "I want to go".
+**समीपे** (near) comes after a -स्य word: कुटीरस्य समीपे, "near the hut".
+w सुवर्णम् | gold | 🪙
+w विचित्रः | strange | 🌀
+w कुटीरम् | hut | 🛖
+w माया | illusion | 🎭
+w भयम् | fear | 😨
+w शब्दः | sound | 🔊
+w दूरम् | far | 🔭
+w समीपे | near | 📌
+w शक्नोति | can | ✅
+w द्रष्टुम् | to see | 👀
+w गन्तुम् | to go | 🚶
+w ग्रहीतुम् | to catch | 🫴
+s सीता मृगं द्रष्टुम् इच्छति | Sita wants to see the deer
+s रामः मृगं ग्रहीतुम् इच्छति | Rama wants to catch the deer
+s अहं वनं गन्तुं शक्नोमि | I can go to the forest
+s विचित्रः मृगः धावति | A strange deer runs
+s मृगः दूरं गच्छति | The deer goes far
+s मृगः कुटीरस्य समीपे अस्ति | The deer is near the hut
+s लक्ष्मणः शब्दं शृणोति | Lakshmana hears a sound
+s सा गन्तुं न शक्नोति | She cannot go
+s एषा माया अस्ति | This is an illusion
+s त्वं किं कर्तुम् इच्छसि ? | What do you want to do?
+s अहं जलं पातुम् इच्छामि | I want to drink water
+s सीता गीतं श्रोतुम् इच्छति | Sita wants to hear a song | Sita wants to listen to a song
+s मम भयं नास्ति | I have no fear | I am not afraid
+s मृगस्य वर्णः सुवर्णम् इव अस्ति | The deer's colour is like gold | The deer's color is like gold
+d सीता मृगं [द्रष्टुम्/पश्यति/पश्यामि] इच्छति | Sita wants to see the deer
+d अहं वनं गन्तुं [शक्नोमि/शक्नोति/शक्नोषि] | I can go to the forest
+d मृगः कुटीरस्य [समीपे/दूरं/तत्र] अस्ति | The deer is near the hut
+d [विचित्रः/विचित्रा/विचित्रम्] मृगः धावति | A strange deer runs
+d अहं जलं [पातुम्/गन्तुम्/द्रष्टुम्] इच्छामि | I want to drink water
+c rama | त्वं किं द्रष्टुम् इच्छसि ? | What do you want to see? | अहं मृगं द्रष्टुम् इच्छामि | I want to see the deer | अहं फलं खादामि | मृगः दूरं गच्छति
+c lakshmana | त्वं गन्तुं शक्नोषि वा ? | Can you go? | आम् । अहं गन्तुं शक्नोमि | Yes. I can go | मम नाम सीता | सः शब्दं शृणोति
+c sita | मृगः कुत्र अस्ति ? | Where is the deer? | मृगः कुटीरस्य समीपे अस्ति | The deer is near the hut | मृगः जलं पिबति | एषा माया अस्ति
+t The Deer of Gold
+l sita | राम ! पश्य ! विचित्रः मृगः । | Rama! Look! A strange deer.
+l sita | अहं तं मृगम् इच्छामि । | I want that deer.
+l lakshmana | एषा माया अस्ति । एषः राक्षसः अस्ति । | This is an illusion. This is a demon.
+q What does Lakshmana think? | The deer is a demon | The deer is hungry | The deer is a gift
+l rama | लक्ष्मण ! अत्र तिष्ठ । सीतां रक्ष । | Lakshmana! Stay here. Protect Sita.
+l n | रामः मृगं ग्रहीतुं गच्छति । मृगः दूरं धावति । | Rama goes to catch the deer. The deer runs far.
+l n | रामः बाणं क्षिपति । मृगः पतति । | Rama shoots an arrow. The deer falls.
+q Who stays with Sita? | Lakshmana | Rama | A sage
+l marica | हा सीते ! हा लक्ष्मण ! | O Sita! O Lakshmana!
+l sita | एषः रामस्य शब्दः ! शीघ्रं गच्छ ! | That is Rama's voice! Go quickly!
+q Why does Sita send Lakshmana away? | She thinks she hears Rama | She is thirsty | She wants fruit
+
+# रावणः | The Ten-Headed King | Sita is taken. Tell what happened in the past.
+> The past tense: add अ- at the front
+Past verbs start with **अ-** and end short: गच्छति → **अ**गच्छ**त्** (went), पश्यति → **अ**पश्य**त्** (saw).
+"I" ends in **-म्** (अपश्यम्), "you" in **-ः** (अगच्छः), "they" in **-न्** (अपिबन्).
+"Was" is **आसीत्**, "I was" is **आसम्**.
+w रावणः | Ravana | 👹
+w भिक्षुः | mendicant | 🧎
+w रेखा | line | ➖
+w विमानम् | flying chariot | 🛸
+w ह्यः | yesterday | ⏮️
+w तदा | then | ⏱️
+w एकाकिनी | alone | 🧍‍♀️
+w आसीत् | was |
+w अगच्छत् | went | 🚶
+w अवदत् | said | 💬
+w अपश्यत् | saw | 👁️
+w अहरत् | took away | 🫳
+s रावणः वनम् अगच्छत् | Ravana went to the forest
+s सीता एकाकिनी आसीत् | Sita was alone
+s सः भिक्षुः न आसीत् | He was not a mendicant
+s रावणः सीताम् अहरत् | Ravana took Sita away | Ravana took away Sita
+s सीता भिक्षुम् अपश्यत् | Sita saw a mendicant
+s ह्यः रामः वने आसीत् | Yesterday Rama was in the forest | Rama was in the forest yesterday
+s अहं मृगम् अपश्यम् | I saw a deer
+s त्वं कुत्र अगच्छः ? | Where did you go?
+s लक्ष्मणः रेखाम् अलिखत् | Lakshmana drew a line | Lakshmana wrote a line
+s विमानं लङ्काम् अगच्छत् | The flying chariot went to Lanka
+s तदा सीता अरोदीत् | Then Sita wept
+s अहं फलम् अखादम् | I ate a fruit
+s ते जलम् अपिबन् | They drank water
+s गुरुः सत्यम् अवदत् | The teacher spoke the truth | The teacher said the truth
+d रावणः वनम् [अगच्छत्/गच्छति/अगच्छम्] | Ravana went to the forest
+d अहं मृगम् [अपश्यम्/अपश्यत्/पश्यामि] | I saw a deer
+d [ह्यः/अद्य/श्वः] रामः वने आसीत् | Yesterday Rama was in the forest
+d ते जलम् [अपिबन्/अपिबत्/पिबन्ति] | They drank water
+d सीता एकाकिनी [आसीत्/अस्ति/आसन्] | Sita was alone
+c rama | ह्यः त्वं कुत्र आसीः ? | Where were you yesterday? | ह्यः अहं नगरे आसम् | Yesterday I was in the city | श्वः अहं गच्छामि | सा वने अस्ति
+c lakshmana | सीता किम् अपश्यत् ? | What did Sita see? | सीता भिक्षुम् अपश्यत् | Sita saw a mendicant | सीता गृहं गच्छति | सीता पुत्री अस्ति
+c rama | रावणः कुत्र अगच्छत् ? | Where did Ravana go? | रावणः लङ्काम् अगच्छत् | Ravana went to Lanka | रावणः जलम् अपिबत् | रावणः बलवान् आसीत्
+t The Mendicant at the Door
+l n | तदा सीता एकाकिनी आसीत् । | At that time Sita was alone.
+l n | रावणः भिक्षुः भूत्वा आगच्छत् । | Ravana came disguised as a mendicant.
+l ravana | मह्यं भिक्षां देहि । | Give me alms.
+l sita | अत्र फलानि सन्ति । | Here are some fruits.
+q How does Ravana appear? | As a mendicant | As a deer | As Rama
+l n | सीता रेखायाः बहिः आगच्छत् । | Sita came outside the line.
+l ravana | अहं रावणः ! अहं लङ्कायाः राजा अस्मि ! | I am Ravana! I am the king of Lanka!
+q What did Sita cross? | The line | The river | The mountain
+l n | रावणः सीतां विमानेन अहरत् । | Ravana took Sita away in his flying chariot.
+l sita | हा राम ! हा लक्ष्मण ! | O Rama! O Lakshmana!
+q How did Ravana leave? | By flying chariot | By boat | On foot
+
+# शबरी | Jatayu and Shabari | A brave bird and a patient friend. Join two actions in one sentence.
+> Having done this: -त्वा and -य
+To say "after doing X", use **-त्वा**: गत्वा (having gone), दृष्ट्वा (having seen), पीत्वा (having drunk).
+If the verb has a prefix, use **-य**: आगत्य (having come), आनीय (having brought).
+गृहं गत्वा पठामि = "Having gone home, I read", or simply "I go home and read".
+w गृध्रः | vulture | 🦅
+w पक्षः | wing | 🪽
+w वृद्धा | old woman | 👵
+w बदरम् | berry | 🍒
+w कार्यम् | work | 🛠️
+w पृच्छति | asks | ❓
+w प्रतीक्षते | waits | ⏳
+w गत्वा | having gone |
+w दृष्ट्वा | having seen |
+w श्रुत्वा | having heard |
+w कृत्वा | having done |
+w आगत्य | having come |
+s रावणः पक्षम् अच्छिनत् | Ravana cut the wing
+s रामः आगत्य जटायुम् अपश्यत् | Having come, Rama saw Jatayu | Rama came and saw Jatayu
+s शबरी वृद्धा आसीत् | Shabari was an old woman | Shabari was old
+s सा रामं प्रतीक्षते | She waits for Rama
+s रामः वृक्षान् अपि अपृच्छत् | Rama asked even the trees | Rama also asked the trees
+s शबरी बदराणि आनीय रामाय अददात् | Having brought berries, Shabari gave them to Rama | Shabari brought berries and gave them to Rama
+s अहं गृहं गत्वा पठामि | Having gone home, I read | I go home and read
+s सः जलं पीत्वा गच्छति | Having drunk water, he goes | He drinks water and goes
+s तत् श्रुत्वा रामः अरोदीत् | Having heard that, Rama wept | Rama heard that and wept
+s बदराणि मधुराणि आसन् | The berries were sweet
+s रामः मार्गं पृच्छति | Rama asks the way | Rama asks the path
+s कार्यं कृत्वा सः हसति | Having done the work, he laughs | He does the work and laughs
+s जटायुः गृध्रः आसीत् | Jatayu was a vulture
+s रावणं दृष्ट्वा जटायुः आगच्छत् | Having seen Ravana, Jatayu came | Jatayu saw Ravana and came
+d रामः वनं [गत्वा/गच्छति/गन्तुम्] जटायुम् अपश्यत् | Having gone to the forest, Rama saw Jatayu
+d अहं गृहं गत्वा [पठामि/पठित्वा/पठितुम्] | Having gone home, I read
+d सः जलं [पीत्वा/पिबति/पातुम्] गच्छति | Having drunk water, he goes
+d शबरी रामं [प्रतीक्षते/पृच्छति/पिबति] | Shabari waits for Rama
+d बदराणि मधुराणि [आसन्/आसीत्/अस्ति] | The berries were sweet
+c lakshmana | शबरी किं ददाति ? | What does Shabari give? | शबरी बदराणि ददाति | Shabari gives berries | शबरी गृध्रः अस्ति | शबरी दूरं गच्छति
+c shabari | गृहं गत्वा त्वं किं करोषि ? | What do you do after going home? | गृहं गत्वा अहं खादामि | After going home, I eat | गृहं महत् अस्ति | सः गृहात् आगच्छति
+c rama | कः पक्षम् अच्छिनत् ? | Who cut the wing? | रावणः पक्षम् अच्छिनत् | Ravana cut the wing | जटायुः गृध्रः अस्ति | खगाः गायन्ति
+t The Bird Who Fought
+l n | रामः आगत्य सीतां न अपश्यत् । | Rama came back and did not see Sita.
+l rama | हे वृक्षाः ! सीता कुत्र अस्ति ? | O trees! Where is Sita?
+l jatayu | राम ! रावणः सीताम् अहरत् । अहं युद्धम् अकरवम् । | Rama! Ravana took Sita away. I fought.
+l n | तत् श्रुत्वा रामः अरोदीत् । | Hearing that, Rama wept.
+q What did Jatayu do? | He fought Ravana | He ran away | He hid Sita
+l n | तदा रामः शबर्याः आश्रमम् अगच्छत् । | Then Rama went to Shabari's hermitage.
+l shabari | राम ! अहं त्वां प्रतीक्षे । | Rama! I have been waiting for you.
+l n | शबरी रामाय बदराणि अददात् । | Shabari gave berries to Rama.
+q What did Shabari give Rama? | Berries | Water | A map
+l rama | एतानि मधुराणि सन्ति । | These are sweet.
+l shabari | सुग्रीवः तव साहाय्यं करिष्यति । | Sugriva will help you.
+q Who will help Rama? | Sugriva | Jatayu | Marica
