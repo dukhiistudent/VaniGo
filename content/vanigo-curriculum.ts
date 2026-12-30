@@ -160,7 +160,7 @@ export const vanigoCourse: CourseSeed = {
             assist(2, "पश्यति (paśyati)", "Sees", ["Goes", "Eats"]),
             assist(3, "वदति (vadati)", "Speaks", ["Drinks", "Sleeps"]),
             assist(4, "खादति (khādati)", "Eats", ["Sees", "Goes"]),
-            assist(5, "पिबति (pिबति)", "Drinks", ["Speaks", "Eats"]),
+            assist(5, "पिबति (pibati)", "Drinks", ["Speaks", "Eats"]),
           ],
         },
         {
