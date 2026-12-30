@@ -18,7 +18,7 @@ export const metadata: Metadata = siteConfig;
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <ClerkProvider appearance={{ variables: { colorPrimary: "#1f8a5b", borderRadius: "14px", fontFamily: "Mukta, sans-serif" } }} telemetry={false} afterSignOutUrl="/">
+    <ClerkProvider appearance={{ variables: { colorPrimary: "#1f8a5b", borderRadius: "14px", fontFamily: "Mukta, sans-serif" } }} signInUrl="/sign-in" signUpUrl="/sign-up" telemetry={false} afterSignOutUrl="/">
       <html lang="en"><body>{children}</body></html>
     </ClerkProvider>
   );
