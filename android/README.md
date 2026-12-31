@@ -1,15 +1,5 @@
 # VaniGo for Android
 
-A small app that opens https://vani-go.vercel.app full screen, using the phone's own browser. Website updates show up in the app by themselves, so it only needs rebuilding if the icon, name or address changes.
+Native Android WebView wrapper of https://vani-go.vercel.app/learn. Website updates appear without a rebuild. Internet and an up-to-date Android System WebView are required. Hosted sign-in and OAuth flows need device testing; external links open in the system browser.
 
-`public/.well-known/assetlinks.json` holds the fingerprint of the signing key. If it doesn't match, the app still works but shows an address bar.
-
-To build, create `android/signing.properties` (never commit it):
-
-```
-storeFile=/path/to/vanigo.keystore
-storePassword=...
-keyAlias=vanigo
-```
-
-Then run `gradle assembleRelease` in this folder. Raise `versionCode` in `app/build.gradle` for every new release.
+Build a test APK with `gradle assembleDebug` in this folder. Debug signing is not suitable for production distribution. A new build may require uninstalling the previous debug-signed APK if the signing key differs.
